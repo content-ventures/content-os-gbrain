@@ -1,0 +1,39 @@
+# Secrets and local authentication
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+*credential*.json
+*token*.json
+*secret*.json
+.ssh/
+
+# Runtime indexes, dependencies and local stores
+node_modules/
+.gbrain/
+pglite/
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.sql.gz
+.DS_Store
+
+# Working outputs and private exports
+trabalho/
+work/
+outputs/
+exports/
+backups/
+*.zip
+*.tar
+*.tgz
+*.age
+*.mp4
+*.mov
+*.wav
+*.mp3

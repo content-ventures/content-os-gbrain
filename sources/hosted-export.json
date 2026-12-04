@@ -1,0 +1,404 @@
+{
+  "source": "Hosted Mausbot, Naturaltech working folder; authorized read-only export",
+  "date": "2026-12-04",
+  "brain_version": "0.5.1",
+  "export_zip_sha256": "b211aafa1d9123232f2bbaec96c702c255a1fe917a638717b7ad0fe51da8e96c",
+  "source_files": 73,
+  "export_manifest_files": 1,
+  "complete_brain": false,
+  "memory_backup_complete": false,
+  "sync_active": false,
+  "scripts_executed": false,
+  "manifest_hashes_verified": 73,
+  "scope": [
+    "root RESOLVER and constitution",
+    "agents",
+    "orchestration",
+    "libraries",
+    "editorial policy",
+    "written visual guidance"
+  ],
+  "not_exported": [
+    "approved memory and its changelog",
+    "GBrain version/config and database-only pages",
+    "git history",
+    "brand assets and fonts",
+    "audio dependencies",
+    "fair configuration",
+    "personas",
+    "radar and SEO source data",
+    "content archive"
+  ],
+  "files": [
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/MANIFESTO.md",
+      "bytes": 8616,
+      "sha256": "31b7cfa52fe6ba9b0cd339715739e9f814ac1e50b9a0127274a3c6ade4d2aa8d"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/RESOLVER.md",
+      "bytes": 6375,
+      "sha256": "b3063e248f3cbdb94788cee3922af1c595e2f93aa46b7d82a1aae54cccaa74b1"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/00-instrucoes-compartilhadas.md",
+      "bytes": 6375,
+      "sha256": "5972e83eccee65dc17a46ece74c55158b29f4005e5cfdccb3175aaf674f6353e"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/01-editor-chefe.md",
+      "bytes": 4602,
+      "sha256": "0aabbcd3bb9e369192866b2966d9e73ec7f436373c52c57b62da0304096c16b6"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/02-reporter.md",
+      "bytes": 4559,
+      "sha256": "7d30ddd371cf215872d18c78fa7ad602797ac56b5f5fbafde4acec5f1b629238"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/03-estrategista-de-busca.md",
+      "bytes": 2514,
+      "sha256": "af6c48c9c31abda28eb5e3a24ab84bd2c9a0444bf1eba013dbeb059918b908e5"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/04-criador.md",
+      "bytes": 2624,
+      "sha256": "fc33bc45bd7cd701fd68534be41dbaa4d65feda7e346931d3fc375decf230bf2"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/05-revisor.md",
+      "bytes": 2109,
+      "sha256": "8060fad6214d592c9a152a582f73e825d95a5f51ef53a1a800597a5ed389664c"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/06-consultor.md",
+      "bytes": 2653,
+      "sha256": "d81dee8abeca1d35533417398935073f3fcb7db5e77087a098645ecdb0d01879"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/_v03/1-reporter.md",
+      "bytes": 3418,
+      "sha256": "06403763c88e09834caa9a0b1631a66176799d9664640c8ef84797f057708b19"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/_v03/2-analista-de-demanda.md",
+      "bytes": 3239,
+      "sha256": "046b120c4635ea5a60ec1a4f8380ed82fb2d233384266b60c84a1073cd7d36da"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/_v03/3-editor-chefe.md",
+      "bytes": 3185,
+      "sha256": "f9656dc4b304bddfd68339887146ee4a3d67bdd29d8d17e04b486085d9954ae5"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/_v03/4-redator.md",
+      "bytes": 2977,
+      "sha256": "f540a1bc944bc6380c38d48b7de25472d5fd71d9d1c6335b0f686e4484a8f159"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/_v03/5-designer.md",
+      "bytes": 2949,
+      "sha256": "8067a7cec386a2844edb3446530d74d2d0a7999932d87684964252ded3163e4f"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/_v03/6-editor-de-video.md",
+      "bytes": 3058,
+      "sha256": "2c32edcadfee92d2228a908d00baa9d0adcfba0f3e35e6175a920ccfff7f1b00"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/_v03/7-conferentes-e-mandala.md",
+      "bytes": 3000,
+      "sha256": "6f80d37aa0b52ece17e1baf1ee6e7471b36c4a39276f6677166acbaec0e410e1"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/_v03/8-melhoria-e-publicador.md",
+      "bytes": 3194,
+      "sha256": "466718ec8ae20176812e8f99e764c3500bbb9d61431ed0c915de901f0738e96f"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/_v03/contratos.md",
+      "bytes": 4235,
+      "sha256": "6b4cc31bb8f076cffe9686d8236b2961133ea6d4a93374332a9f063aa381ac41"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/codigo-skills-mausbot.md",
+      "bytes": 8554,
+      "sha256": "83cea2809fc37d5f5d8b213518db94a4b042cbabe50403b5aa9eaa011f8886d4"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/ficha-de-pauta.schema.json",
+      "bytes": 9908,
+      "sha256": "0eb2e643a9b1a6817bc67898f18a2da7938fc7dd015e397d82b2e0acdeb51216"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/mandala-360.md",
+      "bytes": 2660,
+      "sha256": "6a46dd555a718907a89f32bd178a59217bc7795808dc1e6855d66c3949174db2"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/melhoria-de-prompt.md",
+      "bytes": 2268,
+      "sha256": "77e51d313ab4a6ef931af9f5042dde2f672dff199e27f62a621fd71141776063"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/agentes/memoria.md",
+      "bytes": 4074,
+      "sha256": "b839efaef598c4a5b838fdfad78d84a4b4d51c882e81e41526e2e85f04c9c929"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/guia.md",
+      "bytes": 4586,
+      "sha256": "1bd607d8df22a495f9ca037cea367cdce510ae3bee90155e22eac9554a51edba"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/catalogo.md",
+      "bytes": 6090,
+      "sha256": "195e9fe38723f1a7e6fa289c9689e4b87b5b54eef60c44c1ded495dade71207d"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/cdp.mjs",
+      "bytes": 5032,
+      "sha256": "6abdb25ccc33a8bf6216b8046ab77efce7e7ea91d513789a9dc68d34aaa29b60"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/ds.css",
+      "bytes": 5059,
+      "sha256": "da510615f3a68d3b12901f40973413d2a2bd95b94b0a728b5ab02e0cbc74ec28"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/exemplos/2027-01-12-reapresentacao-video.json",
+      "bytes": 1267,
+      "sha256": "46c5f186bc4a7d35b181fa8195c23c6cce58b88baaadf2996e974461dea53a6c"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/exemplos/2027-01-12-reapresentacao.json",
+      "bytes": 1582,
+      "sha256": "2a037775a429ddb584d254813123a3537ba1078b94922514970a53b84604982e"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/exemplos/2027-01-15-primeiro-expositor.json",
+      "bytes": 417,
+      "sha256": "a686fab7796214e284b3005de389889fba12174290c3d89351ab20ec96bd13a5"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/exemplos/2027-01-18-radar-creatina-video.json",
+      "bytes": 1256,
+      "sha256": "046217168c7b69431d9179f822f10619151b1fe60f8dd96eb04b41019cca6560"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/exemplos/2027-01-18-radar-creatina.json",
+      "bytes": 1594,
+      "sha256": "03b1b857bb4413aebdf4bda25332bb6c9d47b71708f5d59f3cbf7c86834b5cb6"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/exemplos/2027-01-22-story-credenciamento.json",
+      "bytes": 425,
+      "sha256": "c06375aa34a2fae300b8941d24e85d3c4282d849d73d78b26f92d8d288b0d2e6"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/exemplos/2027-01-30-respiro.json",
+      "bytes": 299,
+      "sha256": "35b4aabdbc1f6ac57440ecc487bc2c196a5c460d7c5aa17c77f7f09f2ee7fb4a"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/montar.mjs",
+      "bytes": 5648,
+      "sha256": "f640db62c7cb1d7c7f9a5d865776700941b05c5b9d46b9daada1c112380548ef"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/design/sistema/sistema.mjs",
+      "bytes": 28277,
+      "sha256": "74cd53e33fdaa39c1f9df66b33d6fc98f856f5b941fe077aec82b9c6e6a3e0b2"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/galeria.html",
+      "bytes": 8825,
+      "sha256": "37c52c7df6fbf51d0abb1c20036ba27ed3c90038ca22f0128d4b7866edd34829"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/texto/adaptacao-por-rede.md",
+      "bytes": 5219,
+      "sha256": "b97adf23fddcd89c9ad6c34733f5aa7a79cf56971f48ac9aaacc92571b9c249a"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/texto/carrossel-instagram.md",
+      "bytes": 3469,
+      "sha256": "9195e3dace895a14497a3f59c08d2fd541fbded845c8b98a375441cf32ad22b4"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/texto/post-linkedin.md",
+      "bytes": 1358,
+      "sha256": "d5df5e519bd1dba524315eb3ca4f1240ea0a8f4037bc76de21b7ff0d8a6cdfbe"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/tokens.css",
+      "bytes": 3600,
+      "sha256": "1485d70169b1354b33b0c543adcd738358b4a8f0819e6868f922b576fbcb6eff"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/atencao.md",
+      "bytes": 3377,
+      "sha256": "388a53ec316b27b0ea48f02a84b784c23842910c9a60d0db2098ca3e2588fb16"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/audio.md",
+      "bytes": 2009,
+      "sha256": "7885ef55be045ce749ffcc945d02cbdfbb3126ca4a6fc6d2ec37304f0ae7c949"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/checagem.md",
+      "bytes": 3595,
+      "sha256": "97b3828863f32879c6b256c0c11896b8088841d00a4103ddf0faa0d671484aa3"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/edicao.md",
+      "bytes": 5911,
+      "sha256": "2a827aeb0b0990159e0c786f1044112258cce4164fa0ca702a75bfce06300842"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/frame.md",
+      "bytes": 7256,
+      "sha256": "c1f76cbdd86a21fc48fe3f38cc6e3d84bad85cc6c08af4c10f88a9a014d69aba"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/galeria.md",
+      "bytes": 11597,
+      "sha256": "a3d774402a8407bb764fc0b8b7af64c4fa3aaa433eb939111745d75f78c89f34"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/gerador-de-prompt.md",
+      "bytes": 7999,
+      "sha256": "b97e4f29e7e54360b012a99ff78190e2dc78d354bbe4dbf7996ae9a623e31d06"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/motor/animar.mjs",
+      "bytes": 9372,
+      "sha256": "5e00052171d90bdac107a924fb4c0e9cdd7e1c7e8eea7ee25c005001f2a62f14"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/motor/cena.js",
+      "bytes": 5767,
+      "sha256": "795e41476a9454332b4dd8334a2cec1f3a5247f19ddd098f821d370a8dfec0c7"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/motor/gsap.min.js",
+      "bytes": 73357,
+      "sha256": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/prompts-premium.md",
+      "bytes": 10243,
+      "sha256": "3e9ad165849354197ec247f344763e68240ba83cd18b841732e0ecb3a7953be1"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/constituicao.md",
+      "bytes": 2315,
+      "sha256": "aac9dc9190f52093671cca3e46f0a243be12c907fd0a3e3df94f10092216f18b"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/identidade/fotografia.md",
+      "bytes": 3763,
+      "sha256": "b67667fbccf0c5a59a49bf52668873891a485aeeb40f8132e7d6148c6ff32cdc"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/identidade/templates/atracoes.md",
+      "bytes": 1322,
+      "sha256": "45979decd2559631d8fed259387343311b3a0e92811206ed02265151bf5cd1ef"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/identidade/templates/cartazes.md",
+      "bytes": 1530,
+      "sha256": "f245965c2423ef6e587197223ec6b4251eb1100d99d8532cf1d74d7d1c321a20"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/identidade/templates/feed.md",
+      "bytes": 1445,
+      "sha256": "62d2bbab24dfcfa1ee555804d2f27e567b4c401fb30648114755bebc6321db3e"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/identidade/templates/peca-principal.md",
+      "bytes": 2017,
+      "sha256": "3f8f00bfe7d9e7378493f884c068ea582d7d701cb6cc7634906fffe7ae0e7d64"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/identidade/templates/stories.md",
+      "bytes": 1206,
+      "sha256": "aca083c97b52be15cad8de6fc274793b0bdde885a0dfcb7c10a2d2a9fcfd3208"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/orquestracao/arquitetura.md",
+      "bytes": 10208,
+      "sha256": "89aa8b26818826cd246d94be52fb87cde29f0ab280bf333c81b6dca6aae35863"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/orquestracao/fluxo.md",
+      "bytes": 7067,
+      "sha256": "00feccffd372199f3716ea79d254769156f0302c58eda84120c016ed4fd037bb"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/alegacoes.md",
+      "bytes": 2504,
+      "sha256": "a9871984b3c60fcf050e82351e32f24acc66cd41569f9a3e1c0d62584179dbba"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/canais.md",
+      "bytes": 4648,
+      "sha256": "1ce8620d8fa518942ebddea3c288d138b9248f99c9c2b9a1a7e502f44157676b"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/casos-reais-2026-12.json",
+      "bytes": 16224,
+      "sha256": "0c7cbf0785853ae364af6f9178848723df207d801ee1bf318383d85f175597a6"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/casos.json",
+      "bytes": 10122,
+      "sha256": "8ffe55b7e4c205472e0447fb4c62820ade0e8537b144228522602146546fe844"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/jurisprudencia.md",
+      "bytes": 6332,
+      "sha256": "6bd0e8821db1a16c445f2cd06a96d0e0438da196f55d4725bdf23c1bb3e69301"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/politica-editorial.md",
+      "bytes": 6547,
+      "sha256": "0ca2c2e8f7820fc5439055ba92a7996d592ce1c47654304705e45e954806ce9a"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/proposta-regua-0.2.md",
+      "bytes": 2814,
+      "sha256": "7a446d09e6beb1364090e986460d250e8205e11b9a42052be2764d0b9bccbb9f"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/resultado-teste-real.json",
+      "bytes": 5137,
+      "sha256": "8fef5783e839873749b14fbbd8242b9806e74e38ab008333318a590c82828da4"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/score.mjs",
+      "bytes": 10127,
+      "sha256": "fd81fc423c85ed091778d32b2ec06de76f66e79cf1fab16ea282cb942bf7b95b"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/score.py",
+      "bytes": 5152,
+      "sha256": "2b58565cf7213714dd02435896a6d0a4babc64d03a41d00f6eea4fb6910af67a"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/score.yaml",
+      "bytes": 5358,
+      "sha256": "efbc6928987cf54ea2a6c4d6c72726c8e25402d172abd224f09e90a29f36747d"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/teste_real.py",
+      "bytes": 1232,
+      "sha256": "85b35899e93bdcf7d53565542b5797c73c62ef8631dda88067d8a83e1706f658"
+    },
+    {
+      "path": "clients/naturaltech/snapshots/2026-12-04-v0.5.1/politica/vicios-de-ia.md",
+      "bytes": 3371,
+      "sha256": "04cf85225f4749b0d386f3e349cd5857997dcee717aecaeb3185058c39e6e9a9"
+    }
+  ]
+}
