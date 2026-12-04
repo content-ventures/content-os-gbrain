@@ -6,19 +6,14 @@ O alcance é a plataforma inteira. Cada cliente mantém suas próprias regras e 
 
 ## Estado em 04/12/2026
 
-A primeira versão foi enviada para a branch `brain-foundation` do repositório privado.
-A sincronização da hospedagem ainda não está configurada.
+A branch `naturaltech-sync` contém a cópia atual revisada do cofre e a integração
+preparada para o fluxo do Content OS. Ela preserva os acréscimos da hospedagem
+sobre o pacote v0.4 do Drive. A branch `brain-foundation` é o snapshot parcial antigo.
 
-A primeira versão enviada contém uma **exportação parcial** do cérebro Naturaltech v0.5.1:
-73 arquivos de texto e o manifesto da exportação, com tamanhos e SHA-256 conferidos.
-Ela preserva material para análise, mas não permite restaurar toda a memória nem executar
-o motor completo. Nenhum script importado foi executado nesta preparação.
-
-## Complemento da fonte atual
-
-Na branch `naturaltech-sync`, a pasta `clients/naturaltech/current/` acrescenta 578 arquivos
-conferidos do cofre atual (commit `78f4ecf`). O CSV com contatos e o histórico original
-ficam fora. A sincronização do servidor continua sem configuração.
+O sincronizador de fontes está em `integrations/gbrain-sync/`, com testes e política
+de caminhos permitidos. Sua ativação na hospedagem só deve ser declarada mediante
+comprovante do gancho e do commit remoto. A fonte real do GBrain é `default`.
+O CSV com contatos, o histórico original e a memória privada fora do cofre ficam fora.
 
 ## Organização
 
@@ -43,4 +38,4 @@ o acesso MCP ao Content OS é uma integração separada.
 
 Não guardar chaves, sessões, banco PGLite, dados pessoais, conversas brutas ou cópias de banco
 neste repositório. Fotos, vídeos, áudio, fontes tipográficas e demais ativos devem manter
-origem, direitos e armazenamento apropriados; o pacote recebido não os contém.
+origem, direitos e armazenamento apropriados; a presença de um ativo na cópia não substitui a conferência dos seus direitos.

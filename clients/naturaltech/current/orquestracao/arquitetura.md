@@ -74,7 +74,7 @@ Motivo: nos estudos sobre sistemas com vários agentes, as falhas se concentram 
 ## Como o GBrain entra
 
 - Páginas com verdade atual em cima e linha do tempo embaixo.
-- Este cofre é uma fonte separada (`naturaltech`). Regras de plataforma e de cliente ficam em fontes acima, e a ordem de precedência está na constituição.
+- Este cofre é uma fonte separada (`default` nesta instalação). Regras de plataforma e de cliente ficam em fontes acima, e a ordem de precedência está na constituição.
 - A memória da equipe guarda decisões, aprendizados, exceções, preferências das pessoas, erros a evitar e fontes, cada uma com evidência e validade. Detalhe em `agentes/memoria.md`.
 - Os horários (coleta diária, prévia, revisão em lote, curadoria da memória, relatório da segunda) rodam como tarefas agendadas, não como conversa.
 

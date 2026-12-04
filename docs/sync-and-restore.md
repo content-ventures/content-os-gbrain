@@ -27,7 +27,7 @@ A ausência no pacote não significa ausência na hospedagem.
 A documentação atual do GBrain distingue páginas em arquivos de conteúdo que existe só
 no banco; esse segundo caso não é recuperado apenas clonando o GitHub.
 [Referência oficial](https://github.com/garrytan/gbrain/blob/master/docs/guides/memory-boundaries.md).
-A versão instalada na hospedagem ainda não foi conferida.
+A versão instalada foi conferida: 0.60.794.0 stable, com fonte `default`, importador por commit e embeddings desabilitados. Não há cron ou systemd ativo. O mecanismo revisado de envio está em `integrations/gbrain-sync/README.md`.
 
 ## Prova de recuperação exigida
 
@@ -35,3 +35,9 @@ Clonar o commit publicado em uma pasta limpa, conferir os hashes e recuperar uma
 aprovada com sua fonte, escopo e data. Comparar esse resultado com a hospedagem. Demonstrar
 uma volta para o commit anterior sem alterar produção. Só depois disso chamar de memória
 portátil ou backup recuperável. O pacote parcial atual ainda não satisfaz essa prova.
+
+## Fluxo atualizado
+
+Os seis papéis mantêm os guias do Drive e as melhorias posteriores da hospedagem.
+A atualização de integração está em `clients/naturaltech/current/agentes/content-os-integracao.md`.
+Ela corrige a fonte, usa o catálogo real do MCP e mantém as rotinas editoriais pausadas.

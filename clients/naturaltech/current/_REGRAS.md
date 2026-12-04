@@ -4,7 +4,7 @@ title: Regras do cofre da Naturaltech
 tags: [regras, contexto-para-ia]
 ---
 
-Cofre da operação Francal, fonte `naturaltech` no GBrain. Separado do cofre pessoal e do cofre de trabalho do Pedro.
+Cofre da operação Francal, fonte `default` no GBrain. Separado do cofre pessoal e do cofre de trabalho do Pedro.
 
 - Verdade atual em cima, linha do tempo embaixo da linha `<!-- timeline -->`. A linha do tempo só cresce.
 - Página com `autor: claude` é análise. Só vira regra depois de aprovada por uma pessoa.

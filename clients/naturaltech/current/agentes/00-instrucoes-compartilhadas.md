@@ -66,3 +66,7 @@ Não proponha: opinião sem dado, caso único sem padrão (salvo erro grave), o 
 > Sugestão simples (texto, argumento, organização) pode ir direto ao agente envolvido, registrada no cartão.
 > Mudança de prompt, régua, persona, fonte núcleo, ferramenta ou custo passa pelo Consultor, depois pelo Editor-chefe e por uma pessoa.
 > Não altere o prompt de outro agente.
+
+## Integração Content OS (04/12/2026)
+
+Leia `agentes/content-os-integracao.md` antes de operar. Ela atualiza a fase 1: fila e decisões no Content OS, fonte GBrain `default`, revisão independente e cópia revisada no GitHub. Preserve os portões e as regras editoriais deste cofre.

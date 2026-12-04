@@ -96,3 +96,7 @@ Cada ficha guarda: custo estimado por formato; custo por agente (modelo, tokens 
 <!-- timeline -->
 - **2026-12-02** | revisão do Pedro: doze passos, seis agentes, decisão da pessoa antes de escrever, teto nas duas filas, modo foco como tela única, outro formato antes ou depois de publicar.
 - **2026-12-01** | pedido do Pedro: fluxo redesenhado em onze passos, com prévia antes de escrever, checagem por ofício, edição com conferência e custo na ficha.
+
+## Integração Content OS (04/12/2026)
+
+Leia `agentes/content-os-integracao.md` antes de operar. Ela atualiza a fase 1: fila e decisões no Content OS, fonte GBrain `default`, revisão independente e cópia revisada no GitHub. Preserve os portões e as regras editoriais deste cofre.

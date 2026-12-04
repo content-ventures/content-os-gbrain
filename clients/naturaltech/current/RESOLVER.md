@@ -50,3 +50,7 @@ Pastas com sublinhado (`_sistema`, `_removidos`, `_arquivo`, `_v03`) não entram
 - **2026-12-02** | versão 0.4: seis agentes no lugar dos oito postos; Repórter lê perfis e virais no lugar da lista de criadores; Revisor ganha vícios de IA e alegações.
 - **2026-12-03** | 0.4.3: pasta `feira/` trazida do cofre 0.1 (tinha ficado de fora), playbooks de carrossel e LinkedIn do Pedro em `bibliotecas/texto/`, pasta `marca/` com os arquivos da Flamma.
 - **2026-12-04** | 0.5.0: sistema visual e motor de vídeo em código, som no servidor, pranchas do KV, cota por rede, adaptação por rede e receitas da AIsa.
+
+## Integração Content OS (04/12/2026)
+
+Leia `agentes/content-os-integracao.md` antes de operar. Ela atualiza a fase 1: fila e decisões no Content OS, fonte GBrain `default`, revisão independente e cópia revisada no GitHub. Preserve os portões e as regras editoriais deste cofre.
