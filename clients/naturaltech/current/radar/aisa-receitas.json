@@ -1,0 +1,196 @@
+{
+ "versao": "0.5.3",
+ "conferido_em": "2026-12-04",
+ "nota": "Caminho padrão: servidor MCP aisa do Mausbot (batch_quote e depois batch_use, com a lista de chamadas montada de tool e arguments). Nomes de ferramenta, argumentos e preços conferidos no catálogo da AIsa em 4/12/2026. Preço muda: a cotação de cada rodada é a que vale.",
+ "teto_mensal_usd": 15,
+ "receitas": {
+  "noticias": {
+   "agente": "Repórter",
+   "quando": "todo dia útil, 6h",
+   "pasta": "reporter",
+   "teto_usd": 0.1,
+   "descricao": "Notícias da última semana no Brasil para cada consulta de radar/consultas.json (US$ 0,001 por consulta). Vêm título, link, veículo e data relativa, sem trecho. Fato se confirma na fonte primária.",
+   "tool": "serper.google-serp-news",
+   "arguments": {
+    "body": {
+     "q": "{{termo}}",
+     "gl": "br",
+     "hl": "pt-br",
+     "tbs": "qdr:w",
+     "num": 10
+    }
+   },
+   "termos": {
+    "arquivo": "radar/consultas.json",
+    "caminho": "grupos.consultas",
+    "maximo": 40
+   }
+  },
+  "noticias-com-texto": {
+   "agente": "Repórter",
+   "quando": "quando a pauta pontuar acima de 60 e precisar do trecho",
+   "pasta": "reporter",
+   "teto_usd": 0.2,
+   "descricao": "Busca com o texto da página já extraído (US$ 0,016 por consulta). Passe os termos em --termos ou edite a lista.",
+   "tool": "post_tavily_search",
+   "arguments": {
+    "body": {
+     "query": "{{termo}}",
+     "topic": "news",
+     "time_range": "week",
+     "max_results": 6,
+     "search_depth": "basic"
+    }
+   },
+   "termos": [
+    "Anvisa suplemento alimentar",
+    "varejo de produtos naturais",
+    "mercado de proteína",
+    "GLP-1 varejo alimentos"
+   ]
+  },
+  "internacional": {
+   "agente": "Repórter",
+   "quando": "segunda",
+   "pasta": "reporter",
+   "teto_usd": 0.05,
+   "descricao": "O que as feiras e veículos de fora publicaram no último mês (Expo West, BIOFACH, Vitafoods, New Hope; US$ 0,001 por consulta). Vêm título, link, veículo e data relativa, sem trecho.",
+   "tool": "serper.google-serp-news",
+   "arguments": {
+    "body": {
+     "q": "{{termo}}",
+     "gl": "us",
+     "hl": "en",
+     "tbs": "qdr:m",
+     "num": 10
+    }
+   },
+   "termos": [
+    "Natural Products Expo West 2027",
+    "BIOFACH 2027",
+    "Vitafoods Europe 2027",
+    "supplement industry trends 2027",
+    "functional food trends 2027"
+   ]
+  },
+  "reels": {
+   "agente": "Repórter",
+   "quando": "segunda e quinta",
+   "pasta": "reporter",
+   "teto_usd": 0.1,
+   "descricao": "Reels públicos da última semana para até 8 palavras de radar/virais.json, com plays, curtidas e comentários (US$ 0,0019 por palavra). Matéria-prima dos virais reconstruídos.",
+   "tool": "get_instagram_reels_search",
+   "arguments": {
+    "query": "{{termo}}",
+    "date_posted": "last-week"
+   },
+   "termos": {
+    "arquivo": "radar/virais.json",
+    "caminho": "palavras",
+    "maximo": 8
+   }
+  },
+  "tiktok": {
+   "agente": "Repórter",
+   "quando": "segunda e quinta",
+   "pasta": "reporter",
+   "teto_usd": 0.25,
+   "descricao": "Vídeos do TikTok da semana no Brasil, do mais curtido para o menos (US$ 0,014 por palavra).",
+   "tool": "tiktok.search",
+   "arguments": {
+    "query": "{{termo}}",
+    "region": "BR",
+    "datePosted": "this-week",
+    "sortBy": "most-liked",
+    "trim": true
+   },
+   "termos": {
+    "arquivo": "radar/virais.json",
+    "caminho": "palavras",
+    "maximo": 8
+   }
+  },
+  "linkedin": {
+   "agente": "Repórter",
+   "quando": "quarta",
+   "pasta": "reporter",
+   "teto_usd": 0.05,
+   "descricao": "O que o varejo e a indústria estão publicando no LinkedIn sobre o setor (US$ 0,004 por termo).",
+   "tool": "harvestapi.linkedin-post-search",
+   "arguments": {
+    "search": "{{termo}}",
+    "page": 1
+   },
+   "termos": [
+    "mercado de suplementos Brasil",
+    "varejo de produtos naturais",
+    "alimentos funcionais lançamento",
+    "Naturaltech",
+    "wellness varejo",
+    "clean label indústria"
+   ]
+  },
+  "reacoes": {
+   "agente": "Repórter",
+   "quando": "quando a pauta já está escolhida",
+   "pasta": "reporter",
+   "teto_usd": 0.15,
+   "descricao": "O que as pessoas dizem sobre um assunto em X e Reddit (US$ 0,0014 por post entregue, até 20 por termo). Reação não é pesquisa: entra como contexto, nunca como dado.",
+   "tool": "task_social.search_posts",
+   "arguments": {
+    "body": {
+     "input": {
+      "platform": "x",
+      "query": "{{termo}}",
+      "limit": 10
+     }
+    }
+   },
+   "termos": [
+    "suplemento Anvisa",
+    "creatina",
+    "produtos naturais preço"
+   ]
+  },
+  "seo-volume": {
+   "agente": "Estrategista de busca",
+   "quando": "primeira segunda do mês",
+   "pasta": "estrategista",
+   "teto_usd": 0.12,
+   "descricao": "Busca mensal no Google, no Brasil, mês a mês, para todas as palavras de seo/palavras.json num pedido só (US$ 0,09 por até mil palavras).",
+   "tool": "post_dataforseo_keywords_gads_search_volume_live",
+   "um_pedido": true,
+   "arguments": {
+    "body": [
+     {
+      "keywords": "{{lista}}",
+      "location_code": 2076,
+      "language_code": "pt"
+     }
+    ]
+   },
+   "termos": {
+    "arquivo": "seo/palavras.json",
+    "caminho": "palavras",
+    "maximo": 1000
+   }
+  },
+  "perfis": {
+   "agente": "Consultor",
+   "quando": "segunda, antes do relatório semanal",
+   "pasta": "consultor",
+   "teto_usd": 0.1,
+   "descricao": "Seguidores e os doze posts mais recentes do perfil da feira e dos perfis de comparação de consultor/perfis-de-comparacao.json (US$ 0,0019 por perfil).",
+   "tool": "get_instagram_profile",
+   "arguments": {
+    "handle": "{{termo}}",
+    "trim": "true"
+   },
+   "termos": {
+    "arquivo": "consultor/perfis-de-comparacao.json",
+    "caminho": "perfis",
+    "maximo": 20
+   }
+  }
+ }
+}

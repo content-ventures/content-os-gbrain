@@ -1,0 +1,47 @@
+/* Naturaltech 2027 · tokens do sistema visual
+   Origem: arquivos do Estúdio Flamma (pasta 02_NATURALTECH, 27 a 30/11/2026).
+   Não editar à mão: mudança de identidade entra por nova versão aprovada. */
+
+/* Título: Archivo do Google Fonts (OFL), mesma família da Archivo Condensed da Adobe Fonts, com eixo de largura.
+   Largura 75% e peso 800 equivalem à Condensed ExtraBold; peso 900 à Black. A licença da Adobe Fonts não vale em servidor.
+   Reserva: Archivo Narrow (liberada pela Nara, da Flamma, em 3/12/2026), que só vai até o peso 700. */
+@font-face { font-family: "Archivo"; src: url("../marca/fontes/Archivo[wdth,wght].ttf"); font-weight: 100 900; font-stretch: 62% 125%; }
+@font-face { font-family: "Archivo Narrow"; src: url("../marca/fontes/ArchivoNarrow[wght].ttf"); font-weight: 400 700; }
+/* Texto: Google Sans (OFL desde 2025). Arquivos reduzidos ao alfabeto latino em marca/fontes, com a licença ao lado. */
+@font-face { font-family: "Google Sans"; src: url("../marca/fontes/GoogleSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Google Sans"; src: url("../marca/fontes/GoogleSans-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Google Sans"; src: url("../marca/fontes/GoogleSans-Bold.ttf"); font-weight: 700; }
+
+:root {
+  /* cor */
+  --roxo: #792D80;
+  --roxo-esc: #6D266A;
+  --rosa: #D12E80;
+  --lima: #E5F160;
+  --creme: #FAF4E6;
+  --off: #FFFDF8;
+  --marrom: #592113;
+
+  /* peso de cada cor no KV aprovado (%), usado pelo checador na grade do feed */
+  --peso-creme: 29.1; --peso-rosa: 23.8; --peso-roxo: 19.4; --peso-roxo-esc: 9.3;
+  --peso-marrom: 9.1; --peso-lima: 5.2; --peso-off: 4.1;
+
+  /* tipo */
+  --f-titulo: "Archivo", "Archivo Narrow", sans-serif; --f-titulo-largura: 75%; /* use font-stretch: var(--f-titulo-largura) e font-weight 800 ou 900 */
+  --f-texto: "Google Sans", "Helvetica Neue", Arial, sans-serif;
+  --titulo-entrelinha: 0.9;
+  --titulo-espaco: -0.005em;
+
+  /* forma */
+  --raio-bloco: 30%;      /* um canto só, como no símbolo */
+  --raio-cartao: 28;      /* em unidades da peça */
+  --margem: 72;           /* em unidades da peça (1 unidade = largura / 1080) */
+}
+
+/* esquemas de cor aprovados: cada peça usa um */
+.e-creme   { --fundo: var(--creme);    --titulo: var(--roxo);  --texto: var(--marrom);   --acento: var(--rosa);  --sobre-acento: var(--off);  --bloco-a: var(--rosa);     --bloco-b: var(--roxo);     --linha: rgba(89,33,19,.28); }
+.e-rosa    { --fundo: var(--rosa);     --titulo: var(--creme); --texto: var(--off);      --acento: var(--lima);  --sobre-acento: var(--roxo); --bloco-a: var(--roxo-esc); --bloco-b: var(--roxo);     --linha: rgba(255,253,248,.45); }
+.e-roxo    { --fundo: var(--roxo);     --titulo: var(--creme); --texto: var(--off);      --acento: var(--lima);  --sobre-acento: var(--roxo); --bloco-a: var(--rosa);     --bloco-b: var(--roxo-esc); --linha: rgba(255,253,248,.4); }
+.e-roxoesc { --fundo: var(--roxo-esc); --titulo: var(--lima);  --texto: var(--off);      --acento: var(--rosa);  --sobre-acento: var(--off);  --bloco-a: var(--rosa);     --bloco-b: var(--roxo);     --linha: rgba(255,253,248,.4); }
+.e-lima    { --fundo: var(--lima);     --titulo: var(--roxo);  --texto: var(--roxo-esc); --acento: var(--roxo);  --sobre-acento: var(--off);  --bloco-a: var(--rosa);     --bloco-b: var(--roxo);     --linha: rgba(109,38,106,.35); }
+.e-marrom  { --fundo: var(--marrom);   --titulo: var(--creme); --texto: var(--off);      --acento: var(--lima);  --sobre-acento: var(--marrom); --bloco-a: var(--rosa);   --bloco-b: var(--roxo);     --linha: rgba(255,253,248,.4); }

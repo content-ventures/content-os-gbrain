@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 806 871">
+  <defs>
+    <linearGradient id="Gradiente_sem_nome_9" data-name="Gradiente sem nome 9" x1="341.769" y1="207.528" x2="770.854" y2="207.528" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#faf4e6"/>
+      <stop offset=".162" stop-color="#f9f0e4"/>
+      <stop offset=".306" stop-color="#f7e5de"/>
+      <stop offset=".442" stop-color="#f3d3d5"/>
+      <stop offset=".575" stop-color="#eebac8"/>
+      <stop offset=".704" stop-color="#e799b7"/>
+      <stop offset=".831" stop-color="#de70a2"/>
+      <stop offset=".953" stop-color="#d5418a"/>
+      <stop offset="1" stop-color="#d12e80"/>
+    </linearGradient>
+    <linearGradient id="Gradiente_sem_nome_9-2" data-name="Gradiente sem nome 9" x1="391.843" y1="606.873" x2="805.309" y2="606.873" xlink:href="#Gradiente_sem_nome_9"/>
+    <linearGradient id="Gradiente_sem_nome_9-3" data-name="Gradiente sem nome 9" x1=".654" y1="656.084" x2="414.29" y2="656.084" xlink:href="#Gradiente_sem_nome_9"/>
+  </defs>
+  <path d="M580.917,2.96l-239.148,29.354,46.621,382.464,95.832-12.087,286.632-35.397-29.354-239.148c-12.087-96.695-64.751-137.273-160.583-126.049" style="fill: url(#Gradiente_sem_nome_9);"/>
+  <path d="M781.214,743.714c20.72-25.9,27.627-63.888,22.447-112.235l-29.354-239.148-382.464,46.621,46.621,382.463,239.148-29.353C725.96,786.018,760.494,769.615,781.214,743.714" style="fill: url(#Gradiente_sem_nome_9-2);"/>
+  <path d="M414.29,824.005l-46.62-382.463-239.148,29.353C31.827,482.982-8.751,535.647,2.473,631.478l29.354,239.148L414.29,824.005Z" style="fill: url(#Gradiente_sem_nome_9-3);"/>
+</svg>

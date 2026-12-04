@@ -1,0 +1,114 @@
+{
+ "v-loja-naturais": {
+  "nome": "Dona de loja de produtos naturais",
+  "lado": "visitante",
+  "prioridade": "A",
+  "peso": 0.68,
+  "inscricoes": 4704
+ },
+ "v-loja-suplementos": {
+  "nome": "Dono de loja de suplementos",
+  "lado": "visitante",
+  "prioridade": "A",
+  "peso": 0.61,
+  "inscricoes": 2303
+ },
+ "v-rede-supermercado-farmacia": {
+  "nome": "Compradora de rede (supermercado e farmácia)",
+  "lado": "visitante",
+  "prioridade": "A",
+  "peso": 0.71,
+  "inscricoes": 1840
+ },
+ "v-distribuidor-atacadista": {
+  "nome": "Distribuidor e atacadista",
+  "lado": "visitante",
+  "prioridade": "A",
+  "peso": 0.74,
+  "inscricoes": 4348
+ },
+ "v-food-service": {
+  "nome": "Dono de food service saudável",
+  "lado": "visitante",
+  "prioridade": "B",
+  "peso": 0.52,
+  "inscricoes": 2913
+ },
+ "v-canais-bem-estar": {
+  "nome": "Academia, spa, perfumaria e conveniência",
+  "lado": "visitante",
+  "prioridade": "C",
+  "peso": 0.37,
+  "inscricoes": 1765
+ },
+ "v-nutri-consultorio": {
+  "nome": "Nutricionista dona de consultório",
+  "lado": "visitante",
+  "prioridade": "A",
+  "peso": 0.66,
+  "inscricoes": 4159
+ },
+ "v-nutri-clinica-estudante": {
+  "nome": "Nutricionista sem consultório próprio",
+  "lado": "visitante",
+  "prioridade": "B",
+  "peso": 0.62,
+  "inscricoes": 7758
+ },
+ "v-prescritor-clinico": {
+  "nome": "Médico e outros profissionais de saúde",
+  "lado": "visitante",
+  "prioridade": "B",
+  "peso": 0.54,
+  "inscricoes": 3758
+ },
+ "v-movimento-terapias": {
+  "nome": "Educador físico, terapeuta e esteticista",
+  "lado": "visitante",
+  "prioridade": "C",
+  "peso": 0.33,
+  "inscricoes": 1563
+ },
+ "v-entusiasta-planejador": {
+  "nome": "Entusiasta que compra ingresso antes",
+  "lado": "visitante",
+  "prioridade": "C",
+  "peso": 0.34,
+  "inscricoes": 3599
+ },
+ "v-entusiasta-ultima-hora": {
+  "nome": "Entusiasta de última hora",
+  "lado": "visitante",
+  "prioridade": "C",
+  "peso": 0.41,
+  "inscricoes": 6401
+ },
+ "x-fundador-marca-pequena": {
+  "nome": "Fundador de marca pequena",
+  "lado": "expositor",
+  "prioridade": "A",
+  "peso": 0.69,
+  "inscricoes": 1284
+ },
+ "x-industria-media-grande": {
+  "nome": "Time de indústria média e grande",
+  "lado": "expositor",
+  "prioridade": "A",
+  "peso": 0.65,
+  "inscricoes": 1415
+ },
+ "x-ingredientes-embalagens": {
+  "nome": "Fornecedor de ingredientes, embalagens e equipamentos",
+  "lado": "expositor",
+  "prioridade": "B",
+  "peso": 0.66,
+  "inscricoes": 4109
+ },
+ "x-servicos-para-o-setor": {
+  "nome": "Prestador de serviço para o setor",
+  "lado": "expositor",
+  "prioridade": "C",
+  "peso": 0.5,
+  "inscricoes": 4452
+ }
+}

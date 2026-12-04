@@ -1,0 +1,235 @@
+{
+ "versao": "0.5.0",
+ "fonte": "Google Ads, via DataForSEO (AIsa), Brasil, português. Consulta em 4/12/2026. Os números vêm em faixas: valores iguais entre palavras não são coincidência exata.",
+ "colunas": "media_12m, jan_2026, jun_2026 (buscas por mês)",
+ "palavras": [
+  "naturaltech",
+  "naturaltech 2027",
+  "feira naturaltech",
+  "bio brazil fair",
+  "feira de produtos naturais",
+  "feira de suplementos",
+  "feira de alimentação saudável",
+  "produtos naturais atacado",
+  "fornecedor de produtos naturais",
+  "como abrir loja de produtos naturais",
+  "loja de produtos naturais",
+  "franquia de produtos naturais",
+  "suplementos alimentares",
+  "mercado de suplementos",
+  "alimentos funcionais",
+  "o que são alimentos funcionais",
+  "proteína vegetal",
+  "whey protein",
+  "creatina",
+  "colágeno",
+  "ômega 3",
+  "magnésio",
+  "adaptógenos",
+  "ashwagandha",
+  "kombucha",
+  "plant based",
+  "clean label",
+  "produtos sem glúten",
+  "produtos sem lactose",
+  "produtos veganos",
+  "cosméticos naturais",
+  "clean beauty",
+  "produtos orgânicos",
+  "certificação orgânica",
+  "expo west",
+  "bem estar",
+  "tendências de suplementos",
+  "registro de suplemento anvisa",
+  "rotulagem de suplementos",
+  "tendências wellness"
+ ],
+ "medidas": {
+  "naturaltech": {
+   "media_12m": 4400,
+   "jan_2026": 1300,
+   "jun_2026": 22200
+  },
+  "naturaltech 2027": {
+   "media_12m": 110,
+   "jan_2026": 0,
+   "jun_2026": 260
+  },
+  "feira naturaltech": {
+   "media_12m": 140,
+   "jan_2026": 50,
+   "jun_2026": 880
+  },
+  "bio brazil fair": {
+   "media_12m": 320,
+   "jan_2026": 210,
+   "jun_2026": 1600
+  },
+  "feira de produtos naturais": {
+   "media_12m": 110,
+   "jan_2026": 110,
+   "jun_2026": 320
+  },
+  "feira de suplementos": {
+   "media_12m": 40,
+   "jan_2026": 30,
+   "jun_2026": 50
+  },
+  "feira de alimentação saudável": {
+   "media_12m": 30,
+   "jan_2026": 20,
+   "jun_2026": 30
+  },
+  "produtos naturais atacado": {
+   "media_12m": 320,
+   "jan_2026": 390,
+   "jun_2026": 260
+  },
+  "fornecedor de produtos naturais": {
+   "media_12m": 390,
+   "jan_2026": 480,
+   "jun_2026": 320
+  },
+  "como abrir loja de produtos naturais": {
+   "media_12m": 90,
+   "jan_2026": 110,
+   "jun_2026": 70
+  },
+  "loja de produtos naturais": {
+   "media_12m": 22200,
+   "jan_2026": 22200,
+   "jun_2026": 18100
+  },
+  "franquia de produtos naturais": {
+   "media_12m": 210,
+   "jan_2026": 320,
+   "jun_2026": 170
+  },
+  "suplementos alimentares": {
+   "media_12m": 5400,
+   "jan_2026": 6600,
+   "jun_2026": 5400
+  },
+  "mercado de suplementos": {
+   "media_12m": 50,
+   "jan_2026": 50,
+   "jun_2026": 50
+  },
+  "alimentos funcionais": {
+   "media_12m": 1000,
+   "jan_2026": 720,
+   "jun_2026": 1000
+  },
+  "o que são alimentos funcionais": {
+   "media_12m": 210,
+   "jan_2026": 110,
+   "jun_2026": 210
+  },
+  "proteína vegetal": {
+   "media_12m": 9900,
+   "jan_2026": 12100,
+   "jun_2026": 8100
+  },
+  "whey protein": {
+   "media_12m": 673000,
+   "jan_2026": 823000,
+   "jun_2026": 550000
+  },
+  "creatina": {
+   "media_12m": 550000,
+   "jan_2026": 823000,
+   "jun_2026": 550000
+  },
+  "colágeno": {
+   "media_12m": 110000,
+   "jan_2026": 135000,
+   "jun_2026": 90500
+  },
+  "ômega 3": {
+   "media_12m": 301000,
+   "jan_2026": 368000,
+   "jun_2026": 301000
+  },
+  "magnésio": {
+   "media_12m": 246000,
+   "jan_2026": 301000,
+   "jun_2026": 246000
+  },
+  "adaptógenos": {
+   "media_12m": 590,
+   "jan_2026": 480,
+   "jun_2026": 480
+  },
+  "ashwagandha": {
+   "media_12m": 135000,
+   "jan_2026": 201000,
+   "jun_2026": 110000
+  },
+  "kombucha": {
+   "media_12m": 90500,
+   "jan_2026": 90500,
+   "jun_2026": 74000
+  },
+  "plant based": {
+   "media_12m": 1300,
+   "jan_2026": 1300,
+   "jun_2026": 1000
+  },
+  "clean label": {
+   "media_12m": 1600,
+   "jan_2026": 1300,
+   "jun_2026": 1600
+  },
+  "produtos sem glúten": {
+   "media_12m": 1900,
+   "jan_2026": 2400,
+   "jun_2026": 1900
+  },
+  "produtos sem lactose": {
+   "media_12m": 1000,
+   "jan_2026": 1300,
+   "jun_2026": 1000
+  },
+  "produtos veganos": {
+   "media_12m": 1900,
+   "jan_2026": 2400,
+   "jun_2026": 1600
+  },
+  "cosméticos naturais": {
+   "media_12m": 1300,
+   "jan_2026": 1300,
+   "jun_2026": 1300
+  },
+  "clean beauty": {
+   "media_12m": 880,
+   "jan_2026": 880,
+   "jun_2026": 880
+  },
+  "produtos orgânicos": {
+   "media_12m": 480,
+   "jan_2026": 260,
+   "jun_2026": 390
+  },
+  "certificação orgânica": {
+   "media_12m": 140,
+   "jan_2026": 90,
+   "jun_2026": 170
+  },
+  "expo west": {
+   "media_12m": 170,
+   "jan_2026": 320,
+   "jun_2026": 70
+  },
+  "bem estar": {
+   "media_12m": 27100,
+   "jan_2026": 33100,
+   "jun_2026": 27100
+  }
+ },
+ "sem_dado": [
+  "tendências de suplementos",
+  "registro de suplemento anvisa",
+  "rotulagem de suplementos",
+  "tendências wellness"
+ ]
+}

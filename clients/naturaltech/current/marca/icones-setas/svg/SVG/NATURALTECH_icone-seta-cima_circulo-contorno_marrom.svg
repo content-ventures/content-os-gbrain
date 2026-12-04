@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="NATURALTECH_icone-seta-cima_circulo-contorno_marrom">
+    <circle cx="128" cy="128" r="118" style="fill: none; stroke: #592113; stroke-miterlimit: 10; stroke-width: 20px;"/>
+    <path d="M71.903,140.802l29.634-29.634c5.927-5.926,15.909-1.767,15.909,6.551v75.281s21.316,0,21.316,0v-75.281c0-8.318,10.086-12.477,15.909-6.551l29.634,29.634,15.077-15.077-56.565-56.564c-8.214-8.215-21.42-8.215-29.634,0l-56.565,56.564,15.077,15.077h.208Z" style="fill: #592113;"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "enabledPlugins": {
+    "hyperframes@hyperframes": true,
+    "claude-animation@claude-animation-skill": true
+  },
+  "env": {
+    "HYPERFRAMES_BROWSER_PATH": "/opt/openmausbot-browser/chrome",
+    "HYPERFRAMES_PYTHON": "/data/.openmausbot/tools/kokoro-venv/bin/python"
+  }
+}

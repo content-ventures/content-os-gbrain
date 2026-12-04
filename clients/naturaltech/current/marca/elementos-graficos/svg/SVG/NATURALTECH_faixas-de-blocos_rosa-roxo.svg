@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 240">
+  <g id="NATURALTECH_faixas-de-blocos_rosa-roxo">
+    <rect width="1800" height="240" style="fill: #d12e80;"/>
+    <path d="M84,0h1632v52c0,15.456-12.544,28-28,28H84V0Z" style="fill: #792d80;"/>
+    <path d="M0,80h84v52c0,15.456-12.544,28-28,28H0V80Z" style="fill: #792d80;"/>
+    <path d="M1800,80h-84v52c0,15.456,12.544,28,28,28h56V80Z" style="fill: #792d80;"/>
+    <path d="M76.8,160h1646.4v52c0,15.456-12.544,28-28,28H76.8V160Z" style="fill: #792d80;"/>
+  </g>
+</svg>

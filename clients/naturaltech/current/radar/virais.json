@@ -1,0 +1,21 @@
+{
+  "versao": "0.4.8",
+  "quando": "segunda e quinta, na passada das 6h do Repórter",
+  "minimo_views": 50000,
+  "minimo_curtidas": 1000,
+  "por_rede": 10,
+  "palavras": [
+    {"termo": "creatina", "personas": ["v-loja-suplementos", "v-nutri-consultorio"]},
+    {"termo": "pré-treino natural", "personas": ["v-loja-suplementos"]},
+    {"termo": "loja de produtos naturais", "personas": ["v-loja-naturais"]},
+    {"termo": "suplemento loja", "personas": ["v-loja-suplementos"]},
+    {"termo": "colágeno", "personas": ["v-loja-naturais", "v-nutri-consultorio"]},
+    {"termo": "magnésio", "personas": ["v-loja-naturais", "v-prescritor-clinico"]},
+    {"termo": "whey protein", "personas": ["v-loja-suplementos", "x-fundador-marca-pequena"]},
+    {"termo": "granel saudável", "personas": ["v-loja-naturais"]},
+    {"termo": "nutricionista suplementos", "personas": ["v-nutri-consultorio"]},
+    {"termo": "marca de suplemento", "personas": ["x-fundador-marca-pequena"]},
+    {"termo": "proteína vegetal", "personas": ["x-industria-media-grande", "x-fundador-marca-pequena"]},
+    {"termo": "canetinha emagrecer alimentação", "personas": ["v-nutri-consultorio", "v-loja-suplementos"]}
+  ]
+}

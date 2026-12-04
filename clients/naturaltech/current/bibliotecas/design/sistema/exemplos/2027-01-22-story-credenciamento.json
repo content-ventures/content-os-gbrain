@@ -1,0 +1,6 @@
+{
+ "id": "2027-01-22-story-credenciamento", "formato": "story", "canal": "instagram-stories", "ficha": "institucional: aquecimento do credenciamento",
+ "cards": [
+  {"modelo": "story-aviso", "esquema": "roxo", "tipo": "Credenciamento", "titulo": ["Credenciamento", ["2027", "ac"], "abre em breve."], "frase": "Lojista, comprador ou profissional de saúde: seu lugar na feira está chegando.", "acao": "Ativar lembrete"}
+ ]
+}

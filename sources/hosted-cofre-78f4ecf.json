@@ -1,0 +1,25 @@
+{
+  "source_commit": "78f4ecfcaafc9818777b52777cbf1b7618024ee2",
+  "version_in_commit_message": "0.5.4",
+  "resolver_header_version": "0.5.1",
+  "tracked_files": 579,
+  "included_files": 578,
+  "hashes_verified": 578,
+  "excluded": [
+    "radar/_arquivo/criadores-candidatos-v03.csv"
+  ],
+  "zip_sha256": "e3a3dea9491014dc021682a9918788afe84a2a61a9f7f351e5e245fc729db257",
+  "manifest_sha256": "a3ce308057e6d2a82d8e90a3aed3fc524c233e8dafaa0e7214dbb7824a92ba7f",
+  "source_bytes": 14111033,
+  "snapshot_entries": 579,
+  "partial_v051_common_files_unchanged": 73,
+  "partial_v051_common_files_changed": 0,
+  "scripts_executed": false,
+  "history_included": false,
+  "github_pushed": false,
+  "state": "reviewed source snapshot; runtime sync not active",
+  "source_root": "clients/naturaltech/current",
+  "runtime_sync": false,
+  "original_history_imported": false,
+  "raw_contact_data_imported": false
+}

@@ -1,0 +1,9 @@
+{
+ "id": "2027-01-18-radar-creatina-video", "formato": "video", "canal": "reels-tiktok", "trilha": "pulso", "ficha": "radar: pico de busca por creatina em janeiro (Google Ads via DataForSEO, 4/12/2026)",
+ "cards": [
+  {"modelo": "quiz", "esquema": "roxo", "pilula": "Radar", "titulo": ["Em que mês", "o Brasil mais", ["busca creatina?", "ac"]], "opcoes": ["Janeiro", "Junho", "Outubro"], "instrucao": "Pensa rápido."},
+  {"modelo": "barras", "esquema": "creme", "pilula": "Radar", "titulo": ["Deu janeiro."], "itens": [{"rotulo": "Janeiro de 2026", "valor": 823, "texto": "823 mil"}, {"rotulo": "Junho de 2026", "valor": 550, "texto": "550 mil"}, {"rotulo": "Outubro de 2026", "valor": 450, "texto": "450 mil"}], "fonte": "Buscas mensais por “creatina” no Google, no Brasil. Fonte: Google Ads, via DataForSEO, consulta em 4/12/2026."},
+  {"modelo": "dado", "esquema": "rosa", "pilula": "Radar", "numero": "823", "unidade": "MIL", "frase": "buscas por whey no mesmo mês. O ano começa na prateleira.", "fonte": "Google Ads, via DataForSEO, janeiro de 2026. Consulta em 4/12/2026."},
+  {"modelo": "cta", "esquema": "lima", "pilula": "Radar", "titulo": ["E na sua", ["loja?", "d1"]], "frase": "O que mais sai em janeiro?", "acao": "Comenta aqui"}
+ ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="NATURALTECH_icone-seta-esquerda_circulo-cheio_roxo-escurecido-rosa">
+    <circle cx="128" cy="128" r="128" style="fill: #6d266a;"/>
+    <path d="M140.802,184.097l-29.634-29.634c-5.926-5.927-1.767-15.909,6.551-15.909h75.281s0-21.316,0-21.316h-75.281c-8.318,0-12.477-10.086-6.551-15.909l29.634-29.634-15.077-15.077-56.564,56.565c-8.215,8.214-8.215,21.42,0,29.634l56.564,56.565,15.077-15.077v-.208Z" style="fill: #d12e80;"/>
+  </g>
+</svg>

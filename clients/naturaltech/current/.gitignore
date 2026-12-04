@@ -1,0 +1,17 @@
+# cache e dependências
+node_modules/
+.cache/
+.npm/
+.hyperframes/
+.remotion/
+__pycache__/
+
+# skills baixadas (restaurar com: npx skills install; as versões estão em skills-lock.json)
+.claude/skills/
+.agents/
+
+# arquivos locais do Claude Code
+.claude/settings.local.json
+
+# chaves temporárias entregues pelo Cofre do Mausbot
+.openmausbot-secrets/

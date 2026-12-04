@@ -1,0 +1,9 @@
+{
+ "id": "2027-01-12-reapresentacao", "formato": "carrossel", "canal": "instagram", "ficha": "institucional: reapresentação no KV novo",
+ "cards": [
+  {"modelo": "capa", "variante": "D", "esquema": "rosa", "pilula": "Edição 2027", "titulo": ["O seu encontro", ["de wellness", "d1"], "favorito", ["está de volta.", "d2"]], "foto": "marca/kv/fotos-referencia/amigos-rindo.jpg", "foto_pos": "50% 20%", "selo": "sticker-naturaltech", "rodape": "09–12/06 · Distrito Anhembi"},
+  {"modelo": "numeros", "esquema": "creme", "pilula": "Edição 2026", "titulo": ["O pavilhão", ["em números.", "d1"]], "itens": [{"numero": "63 mil", "rotulo": "visitantes"}, {"numero": "800", "rotulo": "expositores"}, {"numero": "1.500", "rotulo": "lançamentos"}, {"numero": "27", "rotulo": "estados"}], "fonte": "Bio Brazil Fair e Naturaltech somadas, no mesmo pavilhão. Fonte: Post Show Report 2026.", "rodape": "2 de 4"},
+  {"modelo": "lista", "esquema": "roxo", "pilula": "Programação", "titulo": ["O que vem", ["com a feira.", "d1"]], "itens": [{"nome": "WELLNOW Arena", "texto": "Conteúdo de mercado o dia todo."}, {"nome": "WELLNOW Awards", "texto": "Os lançamentos que se destacaram."}, {"nome": "Talk & Taste", "texto": "Receitas ao vivo com chefs."}, {"nome": "Incubadora", "texto": "Marcas novas antes de todo mundo."}], "rodape": "3 de 4"},
+  {"modelo": "cta", "esquema": "lima", "pilula": "Naturaltech 2027", "titulo": ["Salva", ["a data.", "d1"]], "frase": "Marca quem vai com você. O credenciamento abre em breve.", "acao": "9 a 12 de junho de 2027", "rodape": "4 de 4"}
+ ]
+}

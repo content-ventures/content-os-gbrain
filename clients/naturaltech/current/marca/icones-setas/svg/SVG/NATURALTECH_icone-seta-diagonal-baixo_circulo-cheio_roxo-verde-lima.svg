@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="NATURALTECH_icone-seta-diagonal-baixo_circulo-cheio_roxo-verde-lima">
+    <circle cx="128" cy="128" r="128" style="fill: #792d80;"/>
+    <path d="M159.358,79.952v41.909c0,8.382-9.999,12.499-15.881,6.617l-53.232-53.232-15.072,15.073,53.231,53.231c5.882,5.882,1.691,15.955-6.617,15.882h-41.909s0,21.322,0,21.322h79.995c11.617,0,20.954-9.338,20.954-20.955v-79.994s-21.322,0-21.322,0L159.358,79.952Z" style="fill: #e5f160;"/>
+  </g>
+</svg>

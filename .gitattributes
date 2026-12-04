@@ -1,1 +1,4 @@
 clients/naturaltech/snapshots/2026-12-04-v0.5.1/bibliotecas/video/motor/gsap.min.js -whitespace
+
+# Preserve reviewed imported source bytes; no formatting of the original snapshot.
+clients/naturaltech/current/** -whitespace

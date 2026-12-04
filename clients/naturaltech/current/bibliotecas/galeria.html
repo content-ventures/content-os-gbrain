@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Galeria Naturaltech: modelos e blocos de motion</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+@property --n { syntax: "<integer>"; initial-value: 0; inherits: false; }
+*{box-sizing:border-box}body{margin:0;background:var(--creme,#FAF4E6);color:var(--marrom,#592113);font-family:var(--texto,Arial,sans-serif);padding:24px}
+h1,h2,h3,.t{font-family:var(--titulo,"Arial Narrow",sans-serif);text-transform:uppercase;font-weight:800;margin:0;color:var(--roxo,#792D80)}
+h1{font-size:40px}h2{font-size:26px;margin:36px 0 12px}h3{font-size:17px;margin:10px 0 2px}p{margin:0 0 4px;font-size:14px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}.c{background:var(--off,#FFFDF8);border-radius:var(--raio,14px);padding:12px}
+.s{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--roxo,#792D80)}.s *{position:absolute}
+.pill{border-radius:99px;padding:4px 12px;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+/* 1 vinheta de blocos */
+.b1 i{width:11%;height:20%;background:var(--lima,#E5F160);transform:scale(0);animation:pop 4s var(--curva,ease) infinite}.b1 i:nth-child(1){left:39%;top:28%}.b1 i:nth-child(2){left:51%;top:28%;background:var(--off,#fff);animation-delay:.2s}.b1 i:nth-child(3){left:39%;top:51%;background:var(--off,#fff);animation-delay:.4s}.b1 i:nth-child(4){left:51%;top:51%;animation-delay:.6s}
+@keyframes pop{0%{transform:scale(0)}12%,80%{transform:scale(1)}100%{transform:scale(0)}}
+/* 2 transição que empurra */
+.b2 .trk{inset:0;width:200%;display:flex;animation:push 4s var(--curva,ease) infinite}.b2 .trk div{position:relative;width:50%;height:100%;display:grid;place-items:center}.b2 .a{background:var(--creme,#FAF4E6)}.b2 .b{background:var(--roxo,#792D80);color:var(--lima,#E5F160)}
+@keyframes push{0%,35%{transform:translateX(0)}45%,90%{transform:translateX(-50%)}100%{transform:translateX(0)}}
+/* 3 cortina de bloco */
+.b3{animation:bg3 4s steps(1) infinite}.b3 b{inset:0;background:var(--rosa,#D12E80);animation:wipe 4s var(--curva,ease) infinite}
+@keyframes bg3{0%{background:var(--creme,#FAF4E6)}45%{background:var(--roxo,#792D80)}}@keyframes wipe{0%,30%{transform:translateX(-101%)}45%{transform:translateX(0)}60%,100%{transform:translateX(101%)}}
+/* 4 crédito em pílula */
+.b4{background:var(--roxo-escuro,#6D266A)}.b4 .pill{left:6%;bottom:12%;background:var(--lima,#E5F160);color:var(--roxo-escuro,#6D266A);animation:cred 4s var(--curva,ease) infinite}
+@keyframes cred{0%{transform:translateX(-130%)}12%,80%{transform:translateX(0)}92%,100%{transform:translateX(-130%)}}
+/* 5 contador */
+.b5 .num{inset:0;display:grid;place-items:center;font-size:54px;color:var(--lima,#E5F160);animation:cnt 4s ease-out infinite;counter-reset:n var(--n)}.b5 .num::after{content:counter(n) "%";position:static}.b5 small{left:0;right:0;bottom:10%;text-align:center;color:var(--creme,#FAF4E6);font-size:10px}
+@keyframes cnt{0%{--n:0}35%,100%{--n:76}}
+/* 6 citação */
+.b6{background:var(--rosa,#D12E80)}.b6 .q{left:6%;top:0;font-size:60px;color:var(--lima,#E5F160)}.b6 p{left:22%;right:8%;color:var(--off,#fff);font-weight:700;opacity:0;animation:up 4s var(--curva,ease) infinite}.b6 p:nth-of-type(1){top:30%;animation-delay:.2s}.b6 p:nth-of-type(2){top:66%;font-size:11px;font-weight:400;animation-delay:.6s}
+@keyframes up{0%{opacity:0;transform:translateY(12px)}15%,85%{opacity:1;transform:none}100%{opacity:0}}
+/* 7 legenda palavra a palavra */
+.b7{background:var(--roxo-escuro,#6D266A)}.b7 .row{left:0;right:0;bottom:14%;display:flex;gap:6px;justify-content:center}.b7 .row span{position:static;color:var(--off,#fff);animation:word 3s steps(1) infinite}.b7 .row span:nth-child(2){animation-delay:1s}.b7 .row span:nth-child(3){animation-delay:2s}
+@keyframes word{0%{background:var(--lima,#E5F160);color:var(--roxo-escuro,#6D266A)}33%{background:transparent;color:var(--off,#fff)}}
+/* 8 cartão final */
+.b8{background:var(--lima,#E5F160)}.b8 .pill{left:50%;top:38%;background:var(--roxo,#792D80);color:var(--off,#fff);animation:fin 4s var(--curva,ease) infinite}.b8 .t{left:0;right:0;top:62%;text-align:center;font-size:20px;text-transform:none;opacity:0;animation:up 4s var(--curva,ease) .5s infinite}
+@keyframes fin{0%{transform:translate(-50%,0) scale(0)}15%,85%{transform:translate(-50%,0) scale(1)}100%{transform:translate(-50%,0) scale(0)}}
+/* modelos de carrossel */
+.m{position:relative;aspect-ratio:4/5;border-radius:10px;padding:8%;display:flex;flex-direction:column;gap:8px;color:var(--off,#fff)}.m .t{color:inherit;font-size:26px;line-height:.95}.m .big{font-size:76px;color:var(--lima,#E5F160)}.m small{margin-top:auto;font-size:10px}.m .pill{position:static;align-self:flex-start}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style></head><body>
+<h1>Galeria Naturaltech</h1><p>Modelos de carrossel e os oito blocos de motion, com os valores de <code>tokens.css</code>. Prévia em HTML e CSS, pronta para virar composição do HyperFrames.</p>
+<h2>Blocos de motion</h2><div class="g">
+<div class="c"><div class="s b1"><i></i><i></i><i></i><i></i></div><h3>1 Vinheta de blocos</h3><p>Abre todo vídeo. 0,8 s.</p></div>
+<div class="c"><div class="s b2"><div class="trk"><div class="a t">Cena A</div><div class="b t">Cena B →</div></div></div><h3>2 Transição que empurra</h3><p>Troca de assunto. 0,4 s.</p></div>
+<div class="c"><div class="s b3"><b></b></div><h3>3 Cortina de bloco</h3><p>Troca de pessoa ou de lugar. 0,5 s.</p></div>
+<div class="c"><div class="s b4"><span class="pill">Nome · cargo · empresa</span></div><h3>4 Crédito em pílula</h3><p>Toda fala. Fica 3 s.</p></div>
+<div class="c"><div class="s b5"><div class="num t"></div><small>Fonte: Post Show Report 2026</small></div><h3>5 Contador</h3><p>Todo dado. 1,2 s.</p></div>
+<div class="c"><div class="s b6"><span class="q t">“</span><p>Fala exata de quem esteve no palco.</p><p>Nome e sobrenome · cargo, empresa</p></div><h3>6 Citação</h3><p>Fala forte que vale parar a imagem.</p></div>
+<div class="c"><div class="s b7"><div class="row"><span class="pill">quem</span><span class="pill">decide</span><span class="pill">está aqui</span></div></div><h3>7 Legenda palavra a palavra</h3><p>Todo vídeo com fala.</p></div>
+<div class="c"><div class="s b8"><span class="pill">Credencie-se</span><span class="t">naturaltech</span></div><h3>8 Cartão final</h3><p>Fecha todo vídeo. 2 s.</p></div>
+</div>
+<h2>Modelos de carrossel (4:5)</h2><div class="g">
+<div class="c"><div class="m" style="background:var(--roxo,#792D80)"><span class="pill" style="background:var(--lima,#E5F160);color:var(--roxo-escuro,#6D266A)">Mercado</span><span class="t big">76%</span><b>dos visitantes participam do processo de compra</b><small>Post Show Report 2026</small></div><h3>Capa de dado</h3></div>
+<div class="c"><div class="m" style="background:var(--off,#FFFDF8);color:var(--marrom,#592113);outline:2px solid var(--roxo,#792D80)"><span class="pill" style="background:var(--rosa,#D12E80);color:#fff">Regulação</span><span class="t" style="color:var(--roxo,#792D80)">O que muda no rótulo</span><span>→ Lista de ingredientes</span><span>→ Alegações permitidas</span><span>→ Prazo de adequação</span><small>Fonte: Anvisa</small></div><h3>Lista</h3></div>
+<div class="c"><div class="m" style="background:var(--rosa,#D12E80)"><span class="t big" style="font-size:90px;line-height:.6">“</span><b>Fala exata de quem esteve no palco, sem ajuste.</b><small>NOME E SOBRENOME<br>Cargo, empresa</small></div><h3>Citação</h3></div>
+<div class="c"><div class="m" style="background:var(--off,#FFFDF8);color:var(--roxo,#792D80);outline:2px solid var(--roxo,#792D80)"><div style="background:var(--rosa,#D12E80);height:42%;border-radius:6px"></div><span class="t">Expositor confirmado</span><span class="pill" style="background:var(--roxo,#792D80);color:#fff;margin-top:auto">Nome da marca</span></div><h3>Expositor</h3></div>
+<div class="c"><div class="m" style="background:var(--lima,#E5F160);color:var(--roxo-escuro,#6D266A)"><span class="t" style="font-size:34px">Credenciamento aberto</span><b>9 a 12 de junho de 2027<br>Distrito Anhembi</b><span class="pill" style="background:var(--roxo,#792D80);color:#fff;margin-top:auto">Credencie-se</span></div><h3>Agenda e chamada</h3></div>
+<div class="c"><div class="m" style="background:var(--roxo-escuro,#6D266A)"><span class="pill" style="background:var(--lima,#E5F160);color:var(--roxo-escuro,#6D266A)">Fontes</span><span>Post Show Report 2026<br>Base de inscrições 2026</span><b>Leia o artigo completo no site.</b><small>naturaltech</small></div><h3>Fonte e fecho</h3></div>
+</div></body></html>

@@ -1,0 +1,479 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ficha de pauta",
+  "description": "Único objeto que passa de um agente para o outro. Cada agente preenche a sua parte e não altera a dos outros.",
+  "type": "object",
+  "required": [
+    "id",
+    "estado",
+    "fato",
+    "fonte",
+    "icps",
+    "tema"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "estado": {
+      "enum": [
+        "coletada",
+        "triada",
+        "pontuada",
+        "prévia",
+        "aprovada",
+        "em produção",
+        "em revisão",
+        "pronta",
+        "liberada",
+        "agendada",
+        "publicada",
+        "medida",
+        "reserva",
+        "arquivada",
+        "recusada",
+        "bloqueada"
+      ],
+      "description": "Os mesmos nomes do quadro de trabalho em 00-instrucoes-compartilhadas.md, com acento e espaço. Saídas laterais: reserva, arquivada, recusada, bloqueada. A nota (score e faixa) só é exigida depois da triagem."
+    },
+    "fato": {
+      "type": "object",
+      "required": [
+        "resumo",
+        "data_do_fato",
+        "trecho_exato"
+      ],
+      "properties": {
+        "resumo": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "data_do_fato": {
+          "type": "string",
+          "format": "date"
+        },
+        "trecho_exato": {
+          "type": "string"
+        }
+      }
+    },
+    "fonte": {
+      "type": "object",
+      "required": [
+        "tipo",
+        "nome",
+        "endereco",
+        "coletado_em"
+      ],
+      "properties": {
+        "tipo": {
+          "enum": [
+            "oficial",
+            "dado_proprio",
+            "entidade_setorial",
+            "pesquisa_com_metodo",
+            "acesso_da_feira",
+            "imprensa_setorial",
+            "social_confirmada",
+            "expositor",
+            "trend_com_ponte",
+            "social_sem_confirmacao",
+            "agregador"
+          ]
+        },
+        "nome": {
+          "type": "string"
+        },
+        "endereco": {
+          "type": "string"
+        },
+        "coletado_em": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "segunda_fonte": {
+          "type": "string"
+        }
+      }
+    },
+    "demanda": {
+      "type": "object",
+      "properties": {
+        "pergunta": {
+          "type": "string"
+        },
+        "volume": {
+          "type": "integer"
+        },
+        "pagina_destino": {
+          "type": "string"
+        }
+      }
+    },
+    "icps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "lado": {
+      "enum": [
+        "visitante",
+        "expositor",
+        "os_dois"
+      ]
+    },
+    "tema": {
+      "type": "string"
+    },
+    "tipo_de_conteudo": {
+      "enum": [
+        "hard_news",
+        "perene",
+        "cobertura",
+        "novidade_de_expositor",
+        "sustentacao"
+      ]
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "score": {
+      "type": "object",
+      "required": [
+        "total",
+        "blocos"
+      ],
+      "properties": {
+        "total": {
+          "type": "integer"
+        },
+        "blocos": {
+          "type": "object"
+        },
+        "penalidades": {
+          "type": "integer"
+        },
+        "versao_da_regua": {
+          "type": "string"
+        }
+      }
+    },
+    "faixa": {
+      "enum": [
+        "verde",
+        "amarela",
+        "vermelha"
+      ]
+    },
+    "decisao": {
+      "type": "object",
+      "properties": {
+        "abertura": {
+          "type": "string"
+        },
+        "motivo": {
+          "type": "string"
+        },
+        "casos_citados": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "fechamento": {
+          "type": "string"
+        }
+      }
+    },
+    "briefing": {
+      "type": "object",
+      "properties": {
+        "angulo": {
+          "type": "string"
+        },
+        "formato": {
+          "type": "string"
+        },
+        "canal": {
+          "type": "string"
+        },
+        "chamada": {
+          "type": "string"
+        },
+        "palavra_chave": {
+          "type": "string"
+        }
+      }
+    },
+    "entidades": {
+      "type": "array",
+      "description": "Nomes de pessoas, empresas e produtos, já conferidos",
+      "items": {
+        "type": "object",
+        "properties": {
+          "nome": {
+            "type": "string"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "conferido_em": {
+            "type": "string"
+          },
+          "e_expositor": {
+            "type": "boolean"
+          },
+          "autorizacao": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "pecas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "formato": {
+            "type": "string"
+          },
+          "arquivo": {
+            "type": "string"
+          },
+          "modelo": {
+            "type": "string"
+          },
+          "mandala": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "pessoa": {
+      "type": "object",
+      "properties": {
+        "quem": {
+          "type": "string"
+        },
+        "decisao": {
+          "type": "string"
+        },
+        "motivo": {
+          "type": "string"
+        },
+        "quando": {
+          "type": "string"
+        }
+      }
+    },
+    "resultado": {
+      "type": "object",
+      "properties": {
+        "publicado_em": {
+          "type": "string"
+        },
+        "link": {
+          "type": "string"
+        },
+        "metricas": {
+          "type": "object"
+        }
+      }
+    },
+    "custo": {
+      "type": "object",
+      "description": "Quanto custou e quanto pode custar",
+      "properties": {
+        "estimado": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "formato": {
+                "type": "string"
+              },
+              "faixa": {
+                "type": "string"
+              },
+              "valor_brl": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "por_agente": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "agente": {
+                "type": "string"
+              },
+              "modelo": {
+                "type": "string"
+              },
+              "tokens_entrada": {
+                "type": "integer"
+              },
+              "tokens_saida": {
+                "type": "integer"
+              },
+              "tempo_s": {
+                "type": "number"
+              },
+              "ferramentas_brl": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "total": {
+          "type": "object",
+          "properties": {
+            "tokens": {
+              "type": "integer"
+            },
+            "parte_do_limite_do_plano": {
+              "type": "number"
+            },
+            "preco_de_api_equivalente_brl": {
+              "type": "number"
+            }
+          }
+        },
+        "retrabalho": {
+          "type": "object",
+          "properties": {
+            "voltas": {
+              "type": "integer"
+            },
+            "custo_brl": {
+              "type": "number"
+            }
+          }
+        },
+        "teto": {
+          "type": "object",
+          "properties": {
+            "valor_brl": {
+              "type": "number"
+            },
+            "estourou": {
+              "type": "boolean"
+            },
+            "liberado_por": {
+              "type": "string"
+            }
+          }
+        },
+        "desfecho": {
+          "type": "string",
+          "enum": [
+            "publicada",
+            "recusada",
+            "arquivada"
+          ]
+        }
+      }
+    },
+    "previa": {
+      "type": "object",
+      "description": "O que vai para a pessoa no passo 4, antes de qualquer texto",
+      "properties": {
+        "titulo": {
+          "type": "string"
+        },
+        "descricao": {
+          "type": "string"
+        },
+        "perfis": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "subperfil": {
+          "type": "string"
+        },
+        "nota": {
+          "type": "object"
+        },
+        "formatos_possiveis": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "decisao_da_pessoa": {
+      "type": "object",
+      "properties": {
+        "resposta": {
+          "type": "string",
+          "enum": [
+            "aprovar",
+            "mudar_o_angulo",
+            "guardar",
+            "recusar"
+          ]
+        },
+        "canais_e_formatos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "canal": {
+                "type": "string"
+              },
+              "formato": {
+                "type": "string"
+              },
+              "semana": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "motivo": {
+          "type": "string"
+        }
+      }
+    },
+    "sinal": {
+      "type": "string",
+      "enum": [
+        "verde",
+        "amarelo",
+        "vermelho"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "estado": {
+            "enum": [
+              "coletada",
+              "triada",
+              "arquivada"
+            ]
+          }
+        }
+      },
+      "then": {},
+      "else": {
+        "required": [
+          "score",
+          "faixa"
+        ]
+      }
+    }
+  ]
+}

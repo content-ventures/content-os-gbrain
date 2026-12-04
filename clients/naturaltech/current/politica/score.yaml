@@ -1,0 +1,91 @@
+# Modelo de pontuação de pauta da Naturaltech. Versão 0.1, proposta para calibrar com o time.
+# O editor-chefe calcula isto para cada ficha de pauta. Total máximo: 100.
+versao: "0.1"
+limiares: {entra: 70, reserva: 55}        # 70+ entra na grade; 55 a 69 fica de reserva; abaixo arquiva
+blocos:
+  publico: 30        # 26 x maior (peso do ICP x afinidade com o tema) + 4 se serve os dois lados
+  tema: 15
+  fonte: 15
+  momento: 10
+  urgencia: 5
+  exclusividade: 8
+  utilidade: 7
+  demanda: 5
+  ativo: 5
+afinidade: {alta: 1.0, media: 0.6, baixa: 0.2}   # alta e baixa vêm da página de cada ICP; o resto é média
+tema_prioridade:    # P1 = 15, P2 = 10, P3 = 5
+  Lançamentos: 15
+  Regulação e rotulagem: 15
+  Dados de mercado: 15
+  Gestão da loja: 15
+  Tendências de categoria: 15
+  Prática clínica: 15
+  Distribuição e redes: 15
+  Agenda e credenciamento: 15
+  Como expor e vender na feira: 10
+  Histórias de marca: 10
+  Programação e palcos: 10
+  Food service: 10
+  Embalagem e sustentabilidade: 10
+  Internacional: 10
+  Negócio do consultório: 10
+  Estilo de vida: 10
+  Cosméticos naturais: 10
+  Orgânicos e origem: 10
+  Capital e M&A: 5
+fonte_tipo:
+  oficial: 15                 # Diário Oficial, Anvisa, MAPA, conselho profissional, lei publicada
+  dado_proprio: 15            # base, app, pesquisa e acervo da feira
+  entidade_setorial: 12       # associação do setor com dado assinado
+  pesquisa_com_metodo: 12     # instituto com metodologia publicada
+  acesso_da_feira: 12         # entrevista, palestra ou visita feita pela equipe
+  imprensa_setorial: 9        # portal ou revista do setor, com autoria
+  social_confirmada: 9        # post de especialista confirmado em fonte de 12 ou mais
+  expositor: 7                # release ou material de expositor
+  trend_com_ponte: 6          # assunto do dia ligado a dado ou fato do setor
+  social_sem_confirmacao: 3   # serve de sinal, não de fato
+  agregador: 0                # sem autoria ou cópia de release: não é fonte
+momento_fase:   # aderência do tema à fase (0 a 10). Tema fora da tabela vale 7 o ano todo.
+  fases: {1: abertura, 2: abertura, 3: abertura, 4: conversao, 5: conversao, 6: feira, 7: pos, 8: pos, 9: entressafra, 10: entressafra, 11: entressafra, 12: entressafra}
+  Agenda e credenciamento: {abertura: 8, conversao: 10, feira: 10, pos: 2, entressafra: 3}
+  Programação e palcos: {abertura: 4, conversao: 9, feira: 10, pos: 6, entressafra: 3}
+  Lançamentos: {abertura: 6, conversao: 9, feira: 10, pos: 7, entressafra: 5}
+  Como expor e vender na feira: {abertura: 6, conversao: 3, feira: 2, pos: 9, entressafra: 10}
+  Histórias de marca: {abertura: 6, conversao: 7, feira: 8, pos: 8, entressafra: 7}
+  Estilo de vida: {abertura: 5, conversao: 7, feira: 8, pos: 5, entressafra: 5}
+  Capital e M&A: {abertura: 5, conversao: 4, feira: 5, pos: 6, entressafra: 6}
+escalas:
+  urgencia: {5: perde valor em 48 horas, 3: vale por uma semana, 1: não vence}
+  exclusividade: {8: dado inédito da feira, 5: acesso que só a feira tem, 2: fonte pública com leitura própria, 0: repete o que já saiu}
+  utilidade: {7: diz o que muda ou o que fazer, 4: informa, 1: curiosidade}
+  demanda: {5: pergunta ou busca comprovada, 3: aparece em comentário ou atendimento, 0: sem sinal}
+  ativo: {5: citação exata e imagem autorizada, 3: um dos dois, 0: nenhum}
+penalidades:
+  marca_nao_expositora_vitrine: -25    # destaque de marca que não expõe: produto ou marca de quem não expõe como protagonista elogiado
+  vitrine_acima_da_cota: -15           # novidade de expositor além da cota semanal do canal (a chave mantém o nome antigo)
+  repeticao_14_dias: -10               # mesmo tema para o mesmo ICP em 14 dias
+  lado_acima_da_cota: -10              # lado (visitante ou expositor) já passou da cota da semana
+vetos:    # qualquer um barra a pauta antes da conta
+  - politica_partidaria          # partido, candidato, eleição, governo como personagem
+  - alegacao_de_saude            # promessa de efeito que não esteja em lista oficial
+  - negativa_sem_ato_oficial     # denúncia, polêmica ou acusação sem decisão de autoridade
+  - processo_em_andamento        # ação judicial sem decisão final
+  - concorrente_direto           # promoção de outra feira do setor
+  - trend_sem_ponte              # assunto do dia sem ligação com dado ou fato do setor
+  - data_comemorativa            # data de calendário sem fato novo
+  - sem_fonte                    # fonte de nota 0 ou que não dá para rastrear
+  - tragedia_ou_vida_privada     # crime, acidente, saúde ou vida pessoal de alguém
+  - data_da_feira_nao_confirmada
+faixa_amarela:   # passa na conta, mas uma pessoa da operação editorial libera
+  - negativa_com_ato_oficial     # recolhimento, proibição, autuação publicada
+  - politica_publica             # projeto de lei, consulta pública, norma em discussão
+  - marca_nao_expositora_fato    # empresa que não expõe citada como fato de mercado
+  - saude_adjacente              # tema clínico, medicamento, ingrediente com efeito no corpo
+  - decisao_judicial_final
+  - imagem_com_ia
+  - pessoa_sem_autorizacao_registrada
+grade_semanal:   # proposta de divisão de vagas por canal (visitante / expositor / institucional)
+  instagram: [70, 15, 15]
+  linkedin: [40, 45, 15]
+  site: [55, 35, 10]
+  email: [segmentado por ICP]

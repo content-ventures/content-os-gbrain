@@ -1,0 +1,20 @@
+{
+  "versao": "0.4.3",
+  "origem": "radar/teste-tavily.md (teste de 2/12/2026)",
+  "janela_dias": 3,
+  "por_consulta": 8,
+  "excluir_dominios": ["instagram.com", "facebook.com", "tiktok.com", "youtube.com", "pinterest.com", "tavily.com"],
+  "excluir_trechos_de_url": ["bluestudio", "bussola", "patrocinado", "prnewswire", "publieditorial"],
+  "grupos": [
+    {"grupo": "A Varejo", "consultas": ["Anvisa suplemento", "recolhimento suplemento", "produtos naturais varejo", "supermercado saudável", "farmácia suplementos vendas", "granel loja"],
+     "dominios": ["fitfeed.com.br", "supervarejo.com.br", "mercadoeconsumo.com.br", "guiadafarmacia.com.br", "panoramafarmaceutico.com.br", "gironews.com", "abras.com.br", "apas.com.br", "gov.br"]},
+    {"grupo": "B Saúde", "consultas": ["Anvisa suplemento alerta", "CFN nutricionista", "creatina estudo", "GLP-1 alimentação estudo", "fitoterápico Anvisa"],
+     "dominios": ["cfn.org.br", "crn3.org.br", "jornal.usp.br", "agencia.fapesp.br", "g1.globo.com", "cnnbrasil.com.br", "folha.uol.com.br", "veja.abril.com.br", "abeso.org.br", "sbem.org.br", "gov.br"]},
+    {"grupo": "C Marca", "consultas": ["marca saudável investimento", "aquisição suplementos", "lançamento proteína", "startup alimentos saudáveis", "rede varejo listagem"],
+     "dominios": ["fitfeed.com.br", "neofeed.com.br", "startups.com.br", "exame.com", "valor.globo.com", "infomoney.com.br", "braziljournal.com", "foodconnection.com.br"]},
+    {"grupo": "D Cadeia", "consultas": ["ingrediente Anvisa lista", "consulta pública Anvisa alimentos", "proteína vegetal indústria", "embalagem alimentos"],
+     "dominios": ["foodconnection.com.br", "foodnewslatam.com", "gironews.com", "valor.globo.com", "gov.br"]},
+    {"grupo": "Internacional", "consultas": ["natural products industry", "dietary supplements regulation", "GLP-1 food sales", "functional beverage launch"], "dominios": []},
+    {"grupo": "Aberta", "consultas": ["suplementos alimentares Brasil novidade", "produtos naturais tendência Brasil"], "dominios": [], "aberta": true}
+  ]
+}

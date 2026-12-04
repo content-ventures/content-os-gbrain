@@ -9,10 +9,16 @@ O alcance é a plataforma inteira. Cada cliente mantém suas próprias regras e 
 A primeira versão foi enviada para a branch `brain-foundation` do repositório privado.
 A sincronização da hospedagem ainda não está configurada.
 
-A primeira fonte disponível é uma **exportação parcial** do cérebro Naturaltech v0.5.1:
+A primeira versão enviada contém uma **exportação parcial** do cérebro Naturaltech v0.5.1:
 73 arquivos de texto e o manifesto da exportação, com tamanhos e SHA-256 conferidos.
 Ela preserva material para análise, mas não permite restaurar toda a memória nem executar
 o motor completo. Nenhum script importado foi executado nesta preparação.
+
+## Complemento da fonte atual
+
+Na branch `naturaltech-sync`, a pasta `clients/naturaltech/current/` acrescenta 578 arquivos
+conferidos do cofre atual (commit `78f4ecf`). O CSV com contatos e o histórico original
+ficam fora. A sincronização do servidor continua sem configuração.
 
 ## Organização
 

@@ -1,0 +1,458 @@
+{
+ "grupos": [
+  {
+   "id": "A",
+   "nome": "Varejo",
+   "frase": "Compra para revender. Quer saber o que gira, o que a Anvisa tirou da prateleira e quanto sobra de margem.",
+   "temas": "Regra que muda a prateleira; mix e GLP-1; perda, giro e margem; canal novo (farmácia no supermercado, TikTok Shop); preço e tributo."
+  },
+  {
+   "id": "B",
+   "nome": "Saúde",
+   "frase": "Indica para o paciente. Quer evidência, regra profissional e argumento contra o vídeo que o paciente trouxe.",
+   "temas": "Evidência nova (creatina, proteína, GLP-1); Código de Ética e prescrição; paciente com caneta; fitoterapia e manipulação."
+  },
+  {
+   "id": "C",
+   "nome": "Marca",
+   "frase": "Fabrica e expõe. Quer canal de venda, regra para lançar e leitura de quem está comprando quem.",
+   "temas": "Entrar em rede e distribuidor; notificação e ingrediente permitido; capital e M&A; tendência de categoria com dado."
+  },
+  {
+   "id": "D",
+   "nome": "Cadeia",
+   "frase": "Vende para a marca. Quer ingrediente aprovado, reformulação e embalagem.",
+   "temas": "Lista de constituintes; consulta pública; proteína vegetal, fibra, sem açúcar; embalagem e custo."
+  },
+  {
+   "id": "E",
+   "nome": "Consumidor",
+   "frase": "Escrevemos sobre ele, para o profissional. Para o entusiasta, só agenda e credenciamento perto da feira.",
+   "temas": "Comportamento que muda a venda: GLP-1, proteína, longevidade, maduros. Sempre com dado e com a pergunta: o que isso muda na loja?"
+  }
+ ],
+ "personas": [
+  {
+   "slug": "v-loja-naturais",
+   "id": "A1",
+   "grupo": "A",
+   "nome": "Dona de loja de produtos naturais",
+   "quem": "Dona ou gerente de loja de bairro. Compra, atende e decide. 4.704 inscrições, 66% decidem a compra, 59% em SP.",
+   "onde": "Instagram da loja e de achadinhos locais; YouTube de formação de lojista; portal e WhatsApp de distribuidor; TikTok como vitrine.",
+   "veiculos": "Não achamos veículo B2B dedicado ao lojista de naturais: é a lacuna que a Naturaltech pode ocupar. Vozes: canal Rei dos Produtos Naturais, Tiago Vieira (supermercado de naturais e granel), Leandro Rosadas.",
+   "ouvir": "Conversa de balcão com número: giro, margem, mix, prazo. Exemplo de loja parecida com a dela, não de rede grande.",
+   "quer": [
+    "O que está girando nas outras lojas e o que vem de lançamento",
+    "O que a Anvisa proibiu ou recolheu e o que fazer com o estoque",
+    "Como montar granel, kit e vitrine que vendem sem prometer efeito",
+    "Fornecedor com pedido mínimo baixo e margem"
+   ],
+   "dores": [
+    "Farmácia dentro do supermercado (Lei 15.357/2026), e-commerce e TikTok Shop disputando o mesmo cliente",
+    "Produto some da prateleira por ato da Anvisa: ashwagandha (21/10), Muwiz (27/11), tirzepatida sem registro (27/11)",
+    "Quebra e validade no granel; a referência pública de perda é a do supermercado, 2,79% do faturamento (Abrappe, 2025)"
+   ],
+   "escreva": [
+    "Regra da semana em linguagem de balcão: o que saiu, lote, o que fazer hoje",
+    "Caso de loja pequena com número (antes e depois)",
+    "Viral de consumidor virado em operação: kit, granel, vitrine"
+   ],
+   "nao": "Receita e dica de saúde para o cliente final; promessa de efeito; destaque de marca que não expõe.",
+   "viraliza": "Produto mostrado em camadas e kit montado (pré-treino natural: 2,6 mi de views e 39,7 mil salvamentos no TikTok); loja pequena mostrando o salão (147 mil views com 1.472 seguidores).",
+   "match": "granel, prateleira, mix, margem, giro, recolhimento, lote, Anvisa proibiu, pedido mínimo, kit, vitrine, distribuidor",
+   "fontes": "DOU e Anvisa (diário); SuperVarejo, Guia da Farmácia; YouTube e TikTok com a palavra-chave loja de produtos naturais; comentários dos posts da feira.",
+   "prova": "Verificado em 2/12/2026: redes medidas por API, atos da Anvisa, notícias. O que ela lê é hipótese: perguntar no credenciamento."
+  },
+  {
+   "slug": "v-loja-suplementos",
+   "id": "A2",
+   "grupo": "A",
+   "nome": "Dono de loja de suplementos",
+   "quem": "Dono ou equipe de loja de suplementos. 2.303 inscrições. Dono de fora de SP é quem mais vem fazer negócio (26%); a equipe busca conteúdo (16%).",
+   "onde": "YouTube de negócio de suplemento, TikTok e Instagram (onde o cliente dele compra direto da marca), marketplace.",
+   "veiculos": "Canais Marombeiro de Negócios (Renan Carvalho) e Erick Puppin, podcast Made in Brasil (private label), Danilo Fit TV (regulação). Demanda puxada por Cariani, @nutri.nathan e rankings de marca.",
+   "ouvir": "O que dá dinheiro e o que dá multa. Nome do ingrediente, número do ato e o que fazer hoje.",
+   "quer": [
+    "O que pode vender depois do prazo de notificação (1/9/2026)",
+    "Preço e margem contra a marca que vende direto",
+    "Qual whey e qual creatina giram, e por quê",
+    "Como atender quem chega com vídeo do TikTok"
+   ],
+   "dores": [
+    "Marca vendendo direto em TikTok Shop e marketplace: vídeo de afiliada com whey em promoção somou 16,4 mi de views",
+    "Ingrediente proibido e recolhimento: ashwagandha (21/10/2026), Muwiz (27/11/2026)",
+    "Taxa de R$ 3.314 por produto e notificação que tirou itens de linha (RDC 990/2025)"
+   ],
+   "escreva": [
+    "Calendário regulatório do suplemento, semana a semana",
+    "Mercado com dado: whey +124% e creatina +89% em 2025",
+    "Mulher e 40+ como cliente novo da creatina"
+   ],
+   "nao": "Dose, promessa de resultado, ranking de marca (vira destaque de marca).",
+   "viraliza": "Creatina na menopausa (1,03 mi de views com 3,4 mil seguidores); estudo comentado (1,28 mi e 27,9 mil compartilhamentos); o que comprar com R$ 200 (104 mil).",
+   "match": "whey, creatina, notificação, ingrediente proibido, TikTok Shop, private label, preço, recolhimento, Anvisa",
+   "fontes": "DOU e Anvisa; YouTube de negócio de suplemento; TikTok com creatina, whey e loja de suplementos; Brasnutri e ABIAD.",
+   "prova": "Verificado em 2/12/2026 (TikTok e YouTube medidos, atos da Anvisa)."
+  },
+  {
+   "slug": "v-rede-supermercado-farmacia",
+   "id": "A3",
+   "grupo": "A",
+   "nome": "Compradora de rede (supermercado e farmácia)",
+   "quem": "Comprador, gerente de categoria e equipe. 1.840 inscrições. Gerência e equipe são dois terços e vêm ver lançamento; quem decide é a alta gestão.",
+   "onde": "LinkedIn, Instagram de consultor de varejo, APAS Show e Convenção ABRAS.",
+   "veiculos": "SuperVarejo (APAS), SuperHiper (ABRAS), Mercado & Consumo, SA Varejo, Giro News; na farmácia, Guia da Farmácia e Panorama Farmacêutico. Vozes: Leandro Rosadas, Pedro Dellanora, Tiago Vieira, Rafael Haddad, Fernanda Dalben, Fátima Merlin.",
+   "ouvir": "Dado com fonte e método (Scanntech, NielsenIQ, Worldpanel), comparação com rede parecida, número por loja.",
+   "quer": [
+    "Qual categoria saudável cresce, com dado",
+    "O que o GLP-1 tira e põe no carrinho",
+    "Ruptura, perda e espaço de gôndola",
+    "Lançamento com sell-out comprovado"
+   ],
+   "dores": [
+    "Perda de 2,79% do faturamento em 2025 (Abrappe)",
+    "Escala 5x2 e custo de equipe (Abras, 26/11/2026)",
+    "Canetas mudam a farmácia: Mounjaro lidera e semaglutida cai de preço (Guia da Farmácia, nov/2026)"
+   ],
+   "escreva": [
+    "Dado da semana com o que muda na gôndola",
+    "Maduros fazem 68% do faturamento de naturais (APAS Show 2026)",
+    "Proteinização: creatina +117%, iogurte proteico +84%"
+   ],
+   "nao": "Humor de supermercado; dado sem método; lançamento sem dado de giro.",
+   "viraliza": "Consultor mostrando a conta da loja (39,8 mil plays no Instagram, 27/11); prevenção de perdas na prática (27,6 mil). TikTok de dono de supermercado é humor e não serve.",
+   "match": "categoria, sell-out, gôndola, ruptura, perda, sortimento, Scanntech, NielsenIQ, Worldpanel, GLP-1, farmácia, rede",
+   "fontes": "Mercado & Consumo, SuperVarejo e Guia da Farmácia por RSS; Abras, APAS, Abrappe; releases de dado da Scanntech e da NielsenIQ.",
+   "prova": "Verificado em 2/12/2026 (Tavily fechado, Instagram medido, portais setoriais)."
+  },
+  {
+   "slug": "v-distribuidor-atacadista",
+   "id": "A4",
+   "grupo": "A",
+   "nome": "Distribuidor e atacadista",
+   "quem": "4.348 inscrições. O perfil que mais deixa para junho (30% antes). O dono quer fornecedor novo (31% a 35%); três em dez querem expor.",
+   "onde": "LinkedIn e o próprio portal B2B. O resto é hipótese a validar.",
+   "veiculos": "Revista Distribuição (ABAD), Giro News, Mercado & Consumo. Vozes: pouco achado em rede aberta.",
+   "ouvir": "Lista de lançamento com condição comercial e número de giro por região.",
+   "quer": [
+    "Marca nova com margem e exclusividade regional",
+    "O que o lojista está pedindo",
+    "Como o GLP-1 muda o mix: iogurte e whey sobem, salgadinho e refrigerante caem",
+    "Tributo na cadeia a partir de 2027"
+   ],
+   "dores": [
+    "Mix parado e estoque que não gira",
+    "Marca vendendo direto ao varejo e ao consumidor",
+    "Reforma tributária mexendo em preço e crédito"
+   ],
+   "escreva": [
+    "Mix e GLP-1 com dado da Worldpanel",
+    "Agenda de lançamentos da feira por categoria",
+    "Reforma tributária explicada para a cadeia"
+   ],
+   "nao": "Conteúdo para consumidor; lançamento sem condição comercial.",
+   "viraliza": "Sem medição ainda: lacuna para o primeiro mês do Repórter.",
+   "match": "mix, distribuidor, atacado, exclusividade, região, portfólio, margem, B2B, tributária",
+   "fontes": "ABAD, Giro News, Mercado & Consumo; candidatos em quarentena: blogs de software de distribuição.",
+   "prova": "Parcial: base de inscrições forte, redes e veículos a validar."
+  },
+  {
+   "slug": "v-food-service",
+   "id": "A5",
+   "grupo": "A",
+   "nome": "Dono de food service saudável",
+   "quem": "2.913 inscrições (prioridade B). A equipe vem ver lançamento (55%) e pouco decide; o dono de fora de SP planeja cedo (53%).",
+   "onde": "Instagram e aplicativo de delivery.",
+   "veiculos": "Food Connection (canal da Fispal Food Service), ABRASEL, canal iFood para Parceiros (vídeo de vendas no iFood com 60 mil views).",
+   "ouvir": "Ingrediente que entra no cardápio, custo por porção, fornecedor.",
+   "quer": [
+    "Ingrediente e fornecedor novo",
+    "Cardápio sem açúcar e proteico que vende",
+    "Custo e margem no delivery"
+   ],
+   "dores": [
+    "Custo de insumo e margem por prato",
+    "Taxa de aplicativo de delivery",
+    "Cliente com caneta pede menos e diferente: até o sorvete repensa receita (Food Connection)"
+   ],
+   "escreva": [
+    "Ingrediente da feira aplicado a prato",
+    "Dado de consumo de proteína e sem açúcar"
+   ],
+   "nao": "Receita para consumidor.",
+   "viraliza": "Sem medição ainda.",
+   "match": "cardápio, ingrediente, delivery, porção, cozinha, food service",
+   "fontes": "Food Connection, ABRASEL.",
+   "prova": "Parcial: Food Connection e iFood verificados; redes a medir."
+  },
+  {
+   "slug": "v-canais-bem-estar",
+   "id": "A6",
+   "grupo": "A",
+   "nome": "Academia, spa, perfumaria e conveniência",
+   "quem": "1.765 inscrições (prioridade C), concentradas em SP. O dono decide (85%).",
+   "onde": "Instagram e LinkedIn.",
+   "veiculos": "FitFeed cobre academia (SKY FIT, Selfit, Iron Kraft) e é o veículo mais próximo. ACAD Brasil a validar.",
+   "ouvir": "Produto que vende no balcão da academia e do spa.",
+   "quer": [
+    "Produto para revenda no balcão",
+    "Tendência de wellness com dado"
+   ],
+   "dores": [
+    "Margem pequena e pouco espaço"
+   ],
+   "escreva": [
+    "Lançamento com ângulo de revenda"
+   ],
+   "nao": "Treino e dieta.",
+   "viraliza": "Sem medição ainda.",
+   "match": "academia, spa, balcão, wellness, revenda",
+   "fontes": "FitFeed.",
+   "prova": "Parcial."
+  },
+  {
+   "slug": "v-nutri-consultorio",
+   "id": "B1",
+   "grupo": "B",
+   "nome": "Nutricionista dona de consultório",
+   "quem": "4.159 inscrições. Quase todas donas do consultório. De fora de SP, 79% se inscrevem antes de junho e marcam 11,8 interesses.",
+   "onde": "Instagram (o consultório vive dele), congressos (CONBRAN, Ganepão).",
+   "veiculos": "CFN e CRN, Nutritotal, RBNE e periódicos, Jornal da USP, Agência FAPESP, Folha (Bruno Gualano), Veja Saúde. Vozes: Bruno Gualano, Matheus D'Avila, Aline Machado, Gabriela Milanez.",
+   "ouvir": "Evidência com nome do estudo, desenho e limite. Técnico sem jargão de marketing.",
+   "quer": [
+    "O que mudou no Código de Ética (CFN 856/2026) e na prescrição",
+    "Evidência nova sobre creatina, proteína e GLP-1",
+    "Como atender paciente que usa caneta",
+    "Produto novo com evidência e rótulo regular"
+   ],
+   "dores": [
+    "Concorrência com influenciador sem formação; o CFN alerta para desinformação e um estudo da UFF (2026) achou post de nutri sem respaldo",
+    "Paciente chega com vídeo do TikTok",
+    "Regra de uso de imagem com marca mudou"
+   ],
+   "escreva": [
+    "Estudo da semana: o que diz, o que não diz",
+    "Regra profissional explicada",
+    "Pergunta de paciente respondida com evidência"
+   ],
+   "nao": "Dose individual; ranking de marca; antes e depois.",
+   "viraliza": "Evidência explicada (creatina depois dos 40); estudo comentado no TikTok (1,28 mi de views); alerta de especialista (oncologista, 107 mil plays).",
+   "match": "CFN, CRN, prescrição, estudo, evidência, creatina, proteína, GLP-1, paciente, código de ética, fitoterapia",
+   "fontes": "CFN e CRN-3; Jornal da USP e Agência FAPESP; busca acadêmica; programação de congressos.",
+   "prova": "Verificado em 2/12/2026 (CFN, estudos, Instagram medido)."
+  },
+  {
+   "slug": "v-nutri-clinica-estudante",
+   "id": "B2",
+   "grupo": "B",
+   "nome": "Nutricionista sem consultório e estudante",
+   "quem": "7.758 inscrições, o maior grupo da base. 63% vêm ver lançamento e 15% buscam conteúdo. Quem está em gerência compra para clínica ou hospital (18% buscam fornecedor).",
+   "onde": "Instagram e TikTok; CFN (ENENUT, edital de formação).",
+   "veiculos": "CFN e CRN (site, Instagram, ENENUT, CONBRAN), perfis de nutri com evidência. O CFN orienta buscar o Guia Alimentar, universidades e nutricionistas registrados.",
+   "ouvir": "Carreira, programação e produto.",
+   "quer": [
+    "Programação e palcos que viram prática",
+    "Carreira e empregabilidade: pesquisa nacional do CFN com quem se formou na última década",
+    "Para onde a profissão vai: escuta nacional Conexão 600 (CFN, set/2026) sobre áreas de atuação",
+    "Lançamento para clínica, hospital e alimentação escolar"
+   ],
+   "dores": [
+    "Mercado de trabalho e renda no começo da carreira",
+    "Diferenciar-se de quem não tem formação no Instagram",
+    "Espaço no SUS e no PNAE: comissão da Câmara aprovou proposta que fortalece o nutricionista na alimentação escolar (jul/2026)"
+   ],
+   "escreva": [
+    "Programação com o que se leva para a prática",
+    "Carreira com dado do CFN",
+    "Política pública que abre vaga: SUS e PNAE"
+   ],
+   "nao": "Dieta para o público final.",
+   "viraliza": "O mesmo da B1, com mais peso para carreira.",
+   "match": "carreira, estágio, programação, palestra, clínica, hospital, lançamento",
+   "fontes": "CFN e CRN.",
+   "prova": "Parcial: CFN verificado em 2/12/2026; redes a medir."
+  },
+  {
+   "slug": "v-prescritor-clinico",
+   "id": "B3",
+   "grupo": "B",
+   "nome": "Médico e outros profissionais de saúde",
+   "quem": "3.758 inscrições. Uma em cada cinco pessoas da equipe vem por conteúdo (20%). O dono de clínica decide (60%).",
+   "onde": "Instagram profissional, congressos, LinkedIn.",
+   "veiculos": "SBEM e Abeso (GLP-1), periódicos (NEJM, JAMA, Lancet), Anvisa.",
+   "ouvir": "Regra e evidência, sem simplificar.",
+   "quer": [
+    "Regra de manipulação e de injetáveis (Anvisa, 25/11/2026)",
+    "Fitoterapia e o novo Formulário (RDC 1.024/2026)",
+    "Evidência sobre suplemento em populações específicas"
+   ],
+   "dores": [
+    "Produto sem registro vendido como emagrecedor",
+    "Paciente usando suplemento sem orientação"
+   ],
+   "escreva": [
+    "Ato regulatório com efeito na prescrição",
+    "Palestra da feira com a evidência"
+   ],
+   "nao": "Indicação de tratamento.",
+   "viraliza": "Alerta de especialista sobre suplemento (107 mil plays).",
+   "match": "manipulação, injetável, fitoterápico, registro, prescrição, evidência",
+   "fontes": "Anvisa, SBEM, Abeso, periódicos.",
+   "prova": "Parcial: notícias verificadas, redes a medir."
+  },
+  {
+   "slug": "v-movimento-terapias",
+   "id": "B4",
+   "grupo": "B",
+   "nome": "Educador físico, terapeuta e esteticista",
+   "quem": "1.563 inscrições (prioridade C). Vêm por conteúdo e experiência (19%) e networking (13% a 16%).",
+   "onde": "Instagram.",
+   "veiculos": "FitFeed; conselhos de classe a validar.",
+   "ouvir": "Produto e prática.",
+   "quer": [
+    "Lançamento para atendimento",
+    "Programação"
+   ],
+   "dores": [
+    "Pouco tempo e muita informação"
+   ],
+   "escreva": [
+    "Programação e lançamento"
+   ],
+   "nao": "Treino e protocolo.",
+   "viraliza": "Sem medição.",
+   "match": "terapia, estética, academia, atendimento",
+   "fontes": "FitFeed.",
+   "prova": "Parcial."
+  },
+  {
+   "slug": "x-fundador-marca-pequena",
+   "id": "C1",
+   "grupo": "C",
+   "nome": "Fundador de marca pequena",
+   "quem": "1.284 inscrições. De fora de SP, 51% querem expor e 91% decidem.",
+   "onde": "LinkedIn, Instagram de bastidor, podcast de negócio, clubes de fundador.",
+   "veiculos": "FitFeed e o Wellness Builders Club, NeoFeed, Exame, Startups.com.br, Food Connection; fora: Nosh e BevNET (Daily Briefing), Taste Radio, Nutrition Business Journal.",
+   "ouvir": "Caso real com número: quanto vendeu, em quanto tempo, por qual canal.",
+   "quer": [
+    "Como entrar em rede e em distribuidor",
+    "Regra para lançar: notificação, ingrediente permitido, rótulo",
+    "Quem está comprando quem",
+    "Quanto custa expor e o que volta"
+   ],
+   "dores": [
+    "Gigante entrando na categoria: JBS quer suplementos (26/11/2026)",
+    "Custo regulatório: R$ 3.314 por produto",
+    "Prazo de distribuidor e capital de giro"
+   ],
+   "escreva": [
+    "Bastidor de quem já entrou em rede",
+    "Regra para lançar, passo a passo",
+    "M&A lido para a marca pequena"
+   ],
+   "nao": "Destaque de marca que não expõe; fofoca de contrato.",
+   "viraliza": "História de marca que virou negócio grande (barrinha bilionária, 8 mil plays); influenciador que vira dono de marca (Cariani e HAPZ).",
+   "match": "rodada, investimento, aquisição, distribuidor, listagem, rede, lançamento, notificação, private label, fundador",
+   "fontes": "FitFeed por RSS, NeoFeed, Startups.com.br, Nosh Daily Briefing; LinkedIn por palavra-chave.",
+   "prova": "Verificado em 2/12/2026 (LinkedIn, Instagram, FitFeed)."
+  },
+  {
+   "slug": "x-industria-media-grande",
+   "id": "C2",
+   "grupo": "C",
+   "nome": "Time de indústria média e grande",
+   "quem": "1.415 inscrições. Gerência e equipe vêm olhar o mercado (44% a 47% lançamento); a alta gestão vem fazer negócio (23%).",
+   "onde": "LinkedIn.",
+   "veiculos": "Valor, Exame, Food Connection, New Hope, Nutritional Outlook; associações: ABIA, ABIAD, Brasnutri.",
+   "ouvir": "Tendência de categoria com dado e consequência para o portfólio.",
+   "quer": [
+    "Tendência com dado: proteinização, sem açúcar, nutrição para quem usa GLP-1",
+    "Consulta pública e regra (aditivos, lácteos)",
+    "Movimento da concorrência"
+   ],
+   "dores": [
+    "Reformulação e custo",
+    "Imposto Seletivo em bebida açucarada",
+    "Rotulagem"
+   ],
+   "escreva": [
+    "Tendência internacional que chega ao Brasil (FrieslandCampina e GLP-1)",
+    "Consulta pública explicada"
+   ],
+   "nao": "Destaque de concorrente.",
+   "viraliza": "Movimento de grande empresa no LinkedIn: JBS em suplementos (1.439 reações), post do CEO da JBS (427).",
+   "match": "reformulação, tendência, consulta pública, Imposto Seletivo, ingrediente, categoria, exportação, GLP-1",
+   "fontes": "Valor e Exame com filtro; New Hope; Nutritional Outlook; associações.",
+   "prova": "Verificado em 2/12/2026 (LinkedIn e Tavily internacional)."
+  },
+  {
+   "slug": "x-ingredientes-embalagens",
+   "id": "D1",
+   "grupo": "D",
+   "nome": "Fornecedor de ingredientes, embalagens e equipamentos",
+   "quem": "4.109 inscrições. Networking pesa (17% a 22%); o dono vem fazer negócio (24% a 28%) e um terço quer expor.",
+   "onde": "LinkedIn, FiSA, Fispal.",
+   "veiculos": "Food Ingredients Brasil (revista FiB), Food Connection, Summit Future of Nutrition (FiSA), Food News Latam, ITAL (Indústria de Alimentos 2030).",
+   "ouvir": "Ingrediente aprovado, aplicação e regra.",
+   "quer": [
+    "O que pode entrar em suplemento (lista de constituintes) e o que saiu",
+    "Proteína vegetal como alternativa ao whey (tema da FiSA)",
+    "Ingrediente funcional e alimento como remédio (painel Food as Medicine, FiSA 2025)",
+    "IA para formular e embalagem com custo menor"
+   ],
+   "dores": [
+    "Ingrediente fora da lista derruba o produto do cliente",
+    "Aprovação de ingrediente novo"
+   ],
+   "escreva": [
+    "Ato regulatório lido para o fornecedor",
+    "Tendência de ingrediente com aplicação"
+   ],
+   "nao": "Ficha técnica de um fornecedor só.",
+   "viraliza": "Sem medição ainda.",
+   "match": "ingrediente, constituinte, lista, embalagem, proteína vegetal, fibra, aditivo, consulta pública",
+   "fontes": "Food Connection, FiB, Anvisa.",
+   "prova": "Parcial: veículos verificados em 2/12/2026; redes a medir."
+  },
+  {
+   "slug": "x-servicos-para-o-setor",
+   "id": "D2",
+   "grupo": "D",
+   "nome": "Prestador de serviço para o setor",
+   "quem": "4.452 inscrições. Perfil de networking (24% a 29%) e de negócio (27% dos donos); de fora de SP, 33% querem expor.",
+   "onde": "LinkedIn.",
+   "veiculos": "Os mesmos da indústria; consultorias regulatórias publicam no LinkedIn.",
+   "ouvir": "Mercado e regra.",
+   "quer": [
+    "Dado de mercado",
+    "Regra nova e prazo",
+    "M&A"
+   ],
+   "dores": [
+    "Cliente sem verba"
+   ],
+   "escreva": [
+    "Dado de mercado e regra"
+   ],
+   "nao": "Anúncio de serviço.",
+   "viraliza": "Sem medição.",
+   "match": "consultoria, regulatório, software, logística, mercado",
+   "fontes": "LinkedIn.",
+   "prova": "Parcial."
+  }
+ ],
+ "entusiasta": {
+  "slugs": [
+   "v-entusiasta-planejador",
+   "v-entusiasta-ultima-hora"
+  ],
+  "inscricoes": 10000,
+  "texto": "São cerca de 10 mil inscrições, mas estar na base não obriga a escrever para eles. Receita e dica de saúde puxam alegação, diluem a marca B2B e treinam o algoritmo para o público errado. Para o entusiasta: agenda, credenciamento e programação aberta nas seis semanas antes da feira. O consumidor entra o ano todo como assunto, para o profissional: o que ele compra, o que deixou de comprar e o que isso muda na loja."
+ },
+ "removidos": [
+  {
+   "slug": "x-convidado-de-expositor",
+   "porque": "Quem decide a vinda é o expositor. Comunicação vai pelo expositor, não pela redação."
+  }
+ ]
+}
