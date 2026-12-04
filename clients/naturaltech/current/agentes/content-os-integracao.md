@@ -87,3 +87,4 @@ O status só é "sincronizado" quando o commit remoto coincide com o local. Falh
 fica pendente/bloqueada e não segura o commit editorial. A cópia é de mão única,
 da fonte hospedada para o GitHub; mudança feita no GitHub exige aplicação revisada
 no cofre. O GitHub restaura fontes, não todo o banco ou as conversas do Mausbot.
+Registro de configuração: teste do envio após commit em 04/12/2026, sem geração de peças.
