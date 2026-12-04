@@ -75,7 +75,9 @@ export function run({ source, mirror, state, policy, check = false }) {
   const pendingFile = path.join(state, 'pending.json');
   if (git(mirror, ['status', '--porcelain', '--untracked-files=all']).trim()) {
     const pending = fs.existsSync(pendingFile) ? JSON.parse(fs.readFileSync(pendingFile)) : null;
-    if (!pending || pending.sourceHead !== sourceHead || pending.fingerprint !== workFingerprint(mirror)) refuse('mirror_dirty');
+    if (!pending || !/^[a-f0-9]{40}$/.test(pending.sourceHead) || pending.fingerprint !== workFingerprint(mirror)) refuse('mirror_dirty');
+    try { git(source, ['merge-base', '--is-ancestor', pending.sourceHead, sourceHead]); }
+    catch { refuse('pending_source_not_ancestor'); }
   }
   const records = git(source, ['ls-tree', '-rz', '--full-tree', sourceHead], 'buffer').toString('utf8').split('\0').filter(Boolean);
   const allowed = new Set(policy.paths);
@@ -96,9 +98,13 @@ export function run({ source, mirror, state, policy, check = false }) {
       if (fs.existsSync(parent) && fs.lstatSync(parent).isSymbolicLink()) refuse('mirror_symlink');
     }
     const bytes = git(source, ['cat-file', 'blob', object], 'buffer');
-    const previous = fs.existsSync(target) ? fs.readFileSync(target) : Buffer.alloc(0);
+    // Validate against committed history, including when resuming an intact pending tree.
+    let previous;
+    try { previous = git(mirror, ['show', `HEAD:${relative}`], 'buffer'); }
+    catch { previous = Buffer.alloc(0); }
     validateContent(previous, bytes);
-    if (!previous.equals(bytes)) changes.push({ target, relative, bytes });
+    const current = fs.existsSync(target) ? fs.readFileSync(target) : Buffer.alloc(0);
+    if (!current.equals(bytes)) changes.push({ target, relative, bytes });
   }
   // Deletions are not propagated automatically: a bad source commit must not erase the archive.
   for (const name of allowed) if (!present.has(name)) refuse('deletion_requires_review');

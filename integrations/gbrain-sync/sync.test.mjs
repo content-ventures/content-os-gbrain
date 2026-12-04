@@ -117,9 +117,14 @@ git -C "$4" push origin HEAD:refs/heads/naturaltech-sync >/dev/null 2>&1
   assert.throws(() => run({ ...f, check: false }), /publication_not_committed/);
   assert.equal(JSON.parse(fs.readFileSync(path.join(f.state, 'status.json'))).state, 'publishing');
   fs.rmSync(path.join(base, 'simulate-skipped'));
+  fs.writeFileSync(path.join(f.source, 'guide.md'), 'new-private@example.test');
+  f.git(f.source, 'commit', '-am', 'private candidate must stay local');
+  assert.throws(() => run({ ...f, check: false }), /new_contact_requires_review/);
+  fs.writeFileSync(path.join(f.source, 'guide.md'), 'approved');
+  f.git(f.source, 'commit', '-am', 'newer edit while upload was pending');
   const result = run({ ...f, check: false });
   assert.equal(result.state, 'synced');
   assert.equal(result.remoteCommit, f.git(f.mirror, 'rev-parse', 'HEAD').toString().trim());
-  assert.equal(fs.readFileSync(path.join(f.mirror, 'clients/naturaltech/current/guide.md'), 'utf8'), 'updated guide');
+  assert.equal(fs.readFileSync(path.join(f.mirror, 'clients/naturaltech/current/guide.md'), 'utf8'), 'approved');
   assert.equal(JSON.parse(fs.readFileSync(path.join(f.state, 'status.json'))).remoteCommit, result.remoteCommit);
 });

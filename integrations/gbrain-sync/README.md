@@ -47,7 +47,9 @@ event-trigger proof. Report prepared/blocked separately from activated.
 Inspect `state/status.json`; never print credentials or source contents. A privacy,
 new-path or deletion refusal needs review. A pending clean local commit may be
 pushed again with the same guarded publisher. A dirty checkout is accepted only
-when it matches its saved pending fingerprint and source commit exactly.
+when it matches its saved pending fingerprint exactly and the source commit is
+the same or a descendant. All current content is checked again against committed
+mirror history, so a later source commit cannot introduce unchecked contacts.
 
 To disable synchronization, restore the exact original post-commit hook after
 verifying its saved hash; the source and index importer continue working. Do not

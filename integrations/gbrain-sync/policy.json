@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "source": "default",
   "paths": [
     ".claude/settings.json",
@@ -65,6 +65,7 @@
     "constituicao.md",
     "consultor/experimentos.md",
     "consultor/perfis-de-comparacao.json",
+    "exemplos/aprovadas/LEIAME.md",
     "exemplos/padroes-contentplan.md",
     "feira/banco-de-pautas.md",
     "feira/calendario-do-ciclo.md",
