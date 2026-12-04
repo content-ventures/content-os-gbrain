@@ -57,6 +57,16 @@ function workFingerprint(mirror) {
   }
   return h.digest('hex');
 }
+export function publisherFailure(error) {
+  const known = ['refused_visibility', 'blocked_secrets', 'blocked_tracked_deny',
+    'blocked_unscannable', 'blocked_history', 'pull_conflict', 'push_failed',
+    'writer_coordinator_required', 'pglite_busy'];
+  const output = String(error.stdout ?? '') + '\n' + String(error.stderr ?? '');
+  for (const code of known) if (output.includes(code)) return code;
+  if (/not initialized|no configuration|config.*not found|config.*missing/i.test(output)) return 'scan_home_not_initialized';
+  if (/Permission denied.*publickey|authentication failed/i.test(output)) return 'ssh_auth_failed';
+  return 'publisher_failed';
+}
 export function run({ source, mirror, state, policy, check = false }) {
   const sourceHead = git(source, ['rev-parse', 'HEAD']).trim();
   if (!/^[a-f0-9]{40}$/.test(sourceHead)) refuse('invalid_source_head');
@@ -107,11 +117,16 @@ export function run({ source, mirror, state, policy, check = false }) {
   fs.writeFileSync(pendingFile, JSON.stringify({ sourceHead, fingerprint: workFingerprint(mirror) }), { mode: 0o600 });
   // Installed GBrain refuses unverified/public remotes and scans every outgoing commit.
   // No allow-unverified, scan bypass, raw git push, or secret-redaction mode.
-  execFileSync('gbrain', ['sources', 'push', '--path', mirror, '--branch', BRANCH,
+  try { execFileSync('gbrain', ['sources', 'push', '--path', mirror, '--branch', BRANCH,
     '--message', `chore(brain): sync reviewed source ${sourceHead.slice(0, 12)}`, '--json'], {
     stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1024 * 1024, timeout: 360000,
     env: { ...process.env, GBRAIN_ALLOW_UNVERIFIED_REMOTE: '0' },
-  });
+  }); } catch (error) { refuse(publisherFailure(error)); }
+  if (git(mirror, ['status', '--porcelain', '--untracked-files=all']).trim()) refuse('publication_not_committed');
+  const committed = JSON.parse(git(mirror, ['show', 'HEAD:sources/current-sync.json']));
+  if (committed.sourceCommit !== sourceHead || digest(Buffer.from(JSON.stringify(committed))) !== digest(Buffer.from(JSON.stringify(manifest)))) {
+    refuse('manifest_not_confirmed');
+  }
   const local = git(mirror, ['rev-parse', 'HEAD']).trim();
   const remote = git(mirror, ['ls-remote', 'origin', `refs/heads/${BRANCH}`]).split(/\s/)[0];
   if (local !== remote) refuse('remote_not_confirmed');

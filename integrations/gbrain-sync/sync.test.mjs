@@ -4,7 +4,12 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { excluded, safePath, validateContent, run, REMOTE } from './sync.mjs';
+import { excluded, safePath, validateContent, publisherFailure, run, REMOTE } from './sync.mjs';
+
+test('publisher failures disclose only a fixed reason code', () => {
+  assert.equal(publisherFailure({ stdout: '{"status":"refused_visibility","reason":"private details"}' }), 'refused_visibility');
+  assert.equal(publisherFailure({ stderr: 'sensitive unknown details' }), 'publisher_failed');
+});
 
 test('reviewed edits pass while fresh private contacts and keys stop', () => {
   validateContent(Buffer.from('reviewed guide'), Buffer.from('updated guide'));
@@ -92,6 +97,7 @@ esac
   fs.writeFileSync(path.join(bin, 'gbrain'), `#!/bin/sh
 test "$1 $2 $3" = "sources push --path" || exit 20
 test "$5 $6" = "--branch naturaltech-sync" || exit 21
+test ! -f '${base}/simulate-skipped' || exit 0
 git -C "$4" add -- clients/naturaltech/current sources/current-sync.json
 git -C "$4" diff --cached --quiet || git -C "$4" commit -m synthetic-proof >/dev/null
 git -C "$4" push origin HEAD:refs/heads/naturaltech-sync >/dev/null 2>&1
@@ -107,6 +113,10 @@ git -C "$4" push origin HEAD:refs/heads/naturaltech-sync >/dev/null 2>&1
   });
   fs.writeFileSync(path.join(f.source, 'guide.md'), 'updated guide');
   f.git(f.source, 'commit', '-am', 'edit');
+  fs.writeFileSync(path.join(base, 'simulate-skipped'), 'synthetic single-flight skip');
+  assert.throws(() => run({ ...f, check: false }), /publication_not_committed/);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(f.state, 'status.json'))).state, 'publishing');
+  fs.rmSync(path.join(base, 'simulate-skipped'));
   const result = run({ ...f, check: false });
   assert.equal(result.state, 'synced');
   assert.equal(result.remoteCommit, f.git(f.mirror, 'rev-parse', 'HEAD').toString().trim());
