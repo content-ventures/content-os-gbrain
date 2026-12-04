@@ -6,8 +6,8 @@ O alcance é a plataforma inteira. Cada cliente mantém suas próprias regras e 
 
 ## Estado em 04/12/2026
 
-O repositório remoto foi criado. Esta estrutura está preparada localmente para revisão;
-a sincronização da hospedagem ainda não está configurada.
+A primeira versão foi enviada para a branch `brain-foundation` do repositório privado.
+A sincronização da hospedagem ainda não está configurada.
 
 A primeira fonte disponível é uma **exportação parcial** do cérebro Naturaltech v0.5.1:
 73 arquivos de texto e o manifesto da exportação, com tamanhos e SHA-256 conferidos.
