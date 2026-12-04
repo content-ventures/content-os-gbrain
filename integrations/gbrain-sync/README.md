@@ -1,6 +1,8 @@
 # Reviewed source synchronization
 
-Status: implementation tested locally; hosted activation is tracked separately.
+Status: active on 2026-12-04. Event proof: source ceb8089 → remote 6a59501.
+All 579 manifest hashes passed an independent recovery check. Runtime code is
+pinned to 537400f; source text and installation receipts are versioned separately.
 
 One-way flow: committed hosted cofre → isolated checkout → private GitHub branch
 `naturaltech-sync`. The original cofre has no GitHub remote and its history is never
@@ -27,7 +29,9 @@ Persistent root: `/data/redacao-naturaltech/sync-content-os-gbrain`.
 - `code/`: pinned copies of these reviewed scripts and policy, outside the checkout.
 - `checkout/`: clone of only the sanitized GitHub history.
 - `access/`: repository-only SSH identity and pinned GitHub host key; mode 700/600.
-- `scan-home/`: isolated GBrain push configuration, not the active database.
+- `scan-home/`: isolated auxiliary PGLite and push configuration, not the active database.
+  The publisher requires initialization. It was created empty, without embeddings,
+  providers, import or client content; never copy the live brain configuration here.
 - `state/status.json`: source SHA, confirmed remote SHA, or failure code; no file text.
 - `state/pending.json`: receipt for an interrupted, unchanged prepared tree.
 
@@ -38,9 +42,9 @@ GitHub publisher or use `sources harden` to install unrelated maintenance.
 
 Test with `node --test integrations/gbrain-sync/sync.test.mjs`.
 Preview with `node sync.mjs <source> <mirror> <state> <policy.json> --check`.
-Activation requires matching source preimages, passing local tests on the host,
+Activation was verified with matching source preimages, passing local tests on the host,
 repository-only access, a private-remote scan, an exact remote receipt and an
-event-trigger proof. Report prepared/blocked separately from activated.
+event-trigger proof. Report later blocked or stale states explicitly.
 
 ## Failure and rollback
 
@@ -59,3 +63,7 @@ Revoke a dedicated GitHub deploy key separately if access is no longer needed.
 Recovery means cloning the sanitized branch and checking `sources/current-sync.json`
 hashes. This restores reviewed sources. It does not restore private database-only
 memory, `memory/unattributed.md`, conversations, credentials or the running service.
+
+The installed hook and original backup are archived alongside this file. Preserve
+the live importer (20da80da), including its local embedding step; changing this
+publisher does not authorize replacing that importer or the active GBrain config.

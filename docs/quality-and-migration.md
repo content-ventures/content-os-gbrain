@@ -1,47 +1,52 @@
 # Qualidade e migração
 
-## Evidência disponível
+## Evidência atual
 
-Drive consultado em 04/12/2026: pacote do cérebro v0.4. Hospedagem do Pedro: cabeçalho
-RESOLVER v0.5.1, exportado uma vez com autorização de João. No subconjunto recebido,
-21 arquivos foram adicionados, 13 mudaram e 39 mantiveram o mesmo conteúdo em relação
-à v0.4. Não é possível concluir exclusões usando esse pacote parcial.
+O pacote do Drive conferido em 04/12/2026 é o cérebro v0.4. A cópia completa revisada
+do cofre hospedado em 78f4ecf trouxe 578 arquivos, com o CSV de contatos excluído.
+A comparação encontrou 59 arquivos iguais, 32 diferentes e 487 existentes só na
+hospedagem. Dos 32 diferentes, 17 mudaram apenas metadados e 15 têm mudanças de conteúdo.
+Não substituir o cofre hospedado pelo ZIP anterior do Drive.
 
-## Avanços observados na fonte v0.5.1
+Foram preservados montagem visual e vídeo em código, manifesto, portões de marca,
+regras de áudio, adaptação por rede, cotas e cotação de coleta. A revisão posterior
+af65601 acrescentou busca por significado local e o guia de exemplos aprovados.
 
-- Templates e montagem visual em código, com limites de texto e verificação de geometria.
-- Motor de vídeo com cenas, quadros de prova, trilha, efeitos e arquivo final verificável.
-- Manifesto por peça; foto provisória impede liberação nas regras do fluxo.
-- Guias de adaptação por rede, consulta ao GBrain por tarefa e cotação antes de coleta paga.
+Os sete perfis foram atualizados e relidos na interface. A fase 1 da fila na sala
+foi substituída por referência explícita à fila/IDs/versões/decisões do Content OS.
+O GBrain usa a fonte real `default`. A integração está em
+`clients/naturaltech/current/agentes/content-os-integracao.md`.
 
-## Pontos ainda sem validação
+## O que foi demonstrado
 
-- A configuração observada do Criador usa a fase inicial da fila na sala, com publicação
-  desativada. Não comprova que os doze passos do documento estão instalados.
-- O modo de gerar somente HTML não executa as verificações do navegador; um manifesto
-  aprovado nesse modo não comprova uma peça renderizada sem problemas.
-- O motor de vídeo aceita um arquivo de voz externo. Isso não comprova geração e alinhamento
-  da narração por cena. Dependências de som não vieram neste pacote parcial.
-- As fotos e fontes autorizadas, a memória aprovada e os dados originais do radar não vieram.
-- O contrato de fonte editável do Content OS precisa ser conciliado com os templates do Pedro.
+- Oito testes do sincronizador passaram, incluindo controles de privacidade,
+  retomada após novo commit, recusa de contato e publicação sem recibo completo.
+- O scan nativo recusou uma chave fictícia; o controle limpo passou.
+- Um commit real disparou o envio automático; 579 hashes passaram na recuperação.
+- As instruções mantêm Criador e Revisor separados, decisão humana e rotinas pausadas.
 
-Na amostra final de carrossel já existente no Mausbot, cores, tipografia e logo são
-reconhecíveis. Há composição pouco desenvolvida em um slide e fontes de difícil leitura
-na folha de contato. O título atribui buscas a lojistas, mas os dados fornecidos não
-identificam quem pesquisou; essa afirmação precisa mudar ou ganhar evidência. A promessa
-no CTA depende de confirmar que o material completo está pronto. A peça não foi liberada
-nesta análise. A conferência independente dos dados originais continua pendente.
+Na amostra de carrossel já existente, os seis números foram conferidos literalmente
+no arquivo original. A atribuição de buscas a lojistas não é sustentada por esses
+números, e o CTA precisa de um recurso existente. O Revisor independente também
+apontou esses problemas. A peça não foi liberada nesta análise.
 
-## Comparação que permite decidir
+## O que ainda precisa de prova editorial
 
-Usar os mesmos três briefings nos dois fluxos: carrossel, vídeo narrado e artigo. Fixar
-fontes, dados, público, identidade, canal e critérios antes da geração. Registrar modelo
-real, versão do cérebro, revisão, custo e tempo. Toda nova geração paga exige autorização.
+A conexão e a sincronização não demonstram melhora artística. O contrato de fonte
+editável do Content OS ainda precisa ser demonstrado com os templates do Pedro;
+PNG/MP4 e manifesto não comprovam esse contrato. A conexão de produção com identidade
+de robô é separada do MCP operador e não foi declarada disponível nos perfis.
 
-Comparar lado a lado fatos e fontes, utilidade, escrita, marca, composição, movimento,
-voz/legendas, editabilidade e esforço de correção. Criador e Revisor em sessões separadas;
-João avalia as prévias durante o processo. Falha factual, ativo sem direito ou peça vermelha
-bloqueia liberação; uma média alta não apaga essa falha.
+O modo de gerar só HTML não executa as verificações do navegador. Recibo de voz
+não comprova escuta, sincronização ou o MP4 final. Direitos e fotos provisórias
+continuam sendo portões de liberação, mesmo com manifesto aprovado.
 
-A conexão MCP não demonstra melhora artística. A superioridade sobre o motor oficial
-continua sem prova; manter a rotina existente até concluir a comparação e aprovar a mudança.
+Usar três briefings iguais nos dois fluxos: carrossel, vídeo narrado e artigo.
+Fixar fontes, público, identidade, canal e critérios; registrar modelo real,
+versão, revisão, custo e tempo. Toda nova geração paga exige autorização específica.
+Comparar fatos, utilidade, escrita, marca, composição, movimento, voz, editabilidade
+e esforço de correção. João vê as prévias; Criador e Revisor trabalham separados.
+
+A superioridade sobre o motor oficial continua sem prova. Uma média alta não apaga
+falha factual, ativo sem direito ou portão vermelho. Nenhuma peça nova foi gerada
+para provar a sincronização.

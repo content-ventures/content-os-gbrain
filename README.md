@@ -6,19 +6,28 @@ O alcance é a plataforma inteira. Cada cliente mantém suas próprias regras e 
 
 ## Estado em 04/12/2026
 
-A branch `naturaltech-sync` contém a cópia atual revisada do cofre e a integração
-preparada para o fluxo do Content OS. Ela preserva os acréscimos da hospedagem
-sobre o pacote v0.4 do Drive. A branch `brain-foundation` é o snapshot parcial antigo.
+A sincronização automática está ativa: após commit no cofre hospedado, a cópia
+revisada é enviada à branch **`naturaltech-sync`**. Abrir a cópia atual:
+[fontes e integração](https://github.com/content-ventures/content-os-gbrain/tree/naturaltech-sync).
+A branch padrão permanece `brain-foundation`, com o snapshot parcial antigo.
 
-O sincronizador de fontes está em `integrations/gbrain-sync/`, com testes e política
-de caminhos permitidos. Sua ativação na hospedagem só deve ser declarada mediante
-comprovante do gancho e do commit remoto. A fonte real do GBrain é `default`.
-O CSV com contatos, o histórico original e a memória privada fora do cofre ficam fora.
+O evento foi comprovado com a fonte `ceb8089` e o commit remoto `6a59501`.
+Uma recuperação independente conferiu 579 arquivos por SHA-256, sem divergências.
+Os sete perfis aplicados no Mausbot estão preservados em `integrations/mausbot/`.
+A fonte GBrain é `default`; os guias do Drive e os acréscimos posteriores do cofre,
+inclusive o guia de peças aprovadas, foram preservados.
+
+Arquivo novo, exclusão, binário alterado, segredo ou contato novo exige revisão.
+A cópia não inclui contatos privados, histórico original, conversas nem banco.
+GitHub não é cópia integral do ambiente ou da memória privada do aplicativo.
 
 ## Organização
 
 | Caminho | Conteúdo |
 | --- | --- |
+| `clients/naturaltech/current/` | Fonte atual revisada, sincronizada após commit |
+| `integrations/gbrain-sync/` | Código, política e reversão do envio automático |
+| `integrations/mausbot/` | Instruções aplicadas nos sete perfis |
 | `platform/` | Regras comuns aprovadas para todos os clientes; ainda sem conteúdo promovido |
 | `clients/naturaltech/snapshots/2026-12-04-v0.5.1/` | Fonte parcial recebida, preservada sem alterações |
 | `integrations/content-os/` | Contrato e limites da conexão MCP |

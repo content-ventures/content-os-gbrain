@@ -1,0 +1,28 @@
+{
+  "sourceCommit": "ceb8089a11da4ff7919686d0690fce8fd973ad0f",
+  "remoteCommit": "6a595014a8e65f936389e798a274b2854ac78fd4",
+  "filesVerified": 579,
+  "runtimeCodeFilesVerified": 5,
+  "updatedSourceFilesVerified": 7,
+  "mismatches": [],
+  "originalHookPreserved": true,
+  "hookSha256": "8081b026d9c7c95a415cec53a206ef7e76ec4a3d0954e1c7fc097fcc8ac277e0",
+  "nativeScanControls": {
+    "limpo": null,
+    "chave": "publish_secret_found"
+  },
+  "profilesVerified": 7,
+  "codeCommit": "537400f04e2e973335f34c81b1fd2fe5c027af63",
+  "receiptZipSha256": "62a289ffca78d5acba1d563258cfddf45f2a08ae74a7f0f9ef6d69c660d163f1",
+  "status": "active",
+  "verifiedAt": "2026-12-04T22:35:56Z",
+  "direction": "hosted committed reviewed source to sanitized GitHub branch",
+  "branch": "naturaltech-sync",
+  "sourceId": "default",
+  "testsPassed": 8,
+  "importerPreservedSha256": "20da80da6f4b4414bf9e80c64ebbc9b67177e9a2b6fa2a9b6a6a5243119e254b",
+  "access": "repository-only SSH deploy key; private key remains on host",
+  "databaseBackup": false,
+  "editorialRoutines": "paused",
+  "qualitySuperiorityProven": false
+}
