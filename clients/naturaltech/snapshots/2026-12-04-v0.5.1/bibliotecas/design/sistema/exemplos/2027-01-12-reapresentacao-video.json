@@ -1,0 +1,9 @@
+{
+ "id": "2027-01-12-reapresentacao-video", "formato": "video", "canal": "reels-tiktok", "trilha": "pulso", "ficha": "institucional: reapresentação no KV novo",
+ "cards": [
+  {"modelo": "capa", "variante": "D", "esquema": "rosa", "pilula": "Edição 2027", "titulo": ["O seu encontro", ["de wellness", "d1"], "favorito", ["está de volta.", "d2"]], "foto": "marca/kv/fotos-referencia/amigos-rindo.jpg", "foto_pos": "50% 30%"},
+  {"modelo": "numeros", "esquema": "creme", "pilula": "Edição 2026", "titulo": ["O pavilhão", ["em números.", "d1"]], "itens": [{"numero": "63 mil", "rotulo": "visitantes"}, {"numero": "800", "rotulo": "expositores"}, {"numero": "1.500", "rotulo": "lançamentos"}, {"numero": "27", "rotulo": "estados"}], "fonte": "Bio Brazil Fair e Naturaltech somadas, no mesmo pavilhão. Fonte: Post Show Report 2026."},
+  {"modelo": "lista", "esquema": "roxo", "pilula": "Programação", "titulo": ["O que vem", ["com a feira.", "d1"]], "itens": [{"nome": "WELLNOW Arena"}, {"nome": "WELLNOW Awards"}, {"nome": "Talk & Taste"}, {"nome": "Incubadora"}]},
+  {"modelo": "cta", "esquema": "lima", "pilula": "Naturaltech 2027", "titulo": ["Salva", ["a data.", "d1"]], "frase": "O credenciamento abre em breve.", "acao": "9 a 12 de junho de 2027"}
+ ]
+}

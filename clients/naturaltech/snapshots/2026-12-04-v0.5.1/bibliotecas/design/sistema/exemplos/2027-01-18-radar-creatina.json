@@ -1,0 +1,9 @@
+{
+ "id": "2027-01-18-radar-creatina", "formato": "carrossel", "canal": "instagram", "ficha": "radar: pico de busca por creatina em janeiro (Google Ads via DataForSEO, 4/12/2026)",
+ "cards": [
+  {"modelo": "quiz", "esquema": "roxo", "pilula": "Radar", "titulo": ["Em que mês", "o Brasil mais", ["busca creatina?", "ac"]], "opcoes": ["Janeiro", "Junho", "Outubro"], "instrucao": "Responde antes de arrastar.", "rodape": "1 de 4"},
+  {"modelo": "barras", "esquema": "creme", "pilula": "Radar", "titulo": ["Deu janeiro."], "itens": [{"rotulo": "Janeiro de 2026", "valor": 823, "texto": "823 mil"}, {"rotulo": "Junho de 2026", "valor": 550, "texto": "550 mil"}, {"rotulo": "Outubro de 2026", "valor": 450, "texto": "450 mil"}], "fonte": "Buscas mensais por “creatina” no Google, no Brasil. Fonte: Google Ads, via DataForSEO, consulta em 4/12/2026.", "rodape": "2 de 4"},
+  {"modelo": "texto", "esquema": "rosa", "pilula": "Radar", "titulo": ["O ano começa", ["na prateleira.", "d1"]], "pontos": [{"rotulo": "Whey", "texto": "Pico também em janeiro: 823 mil buscas."}, {"rotulo": "Ashwagandha", "texto": "Sobe de 110 mil para 201 mil de dezembro para janeiro."}, {"rotulo": "Para a loja", "texto": "A procura de janeiro se atende com o pedido de dezembro."}], "fonte": "Mesma fonte do card anterior. Janeiro de 2026 contra dezembro de 2025.", "rodape": "3 de 4"},
+  {"modelo": "cta", "esquema": "lima", "pilula": "Radar", "titulo": ["E na sua", ["loja?", "d1"]], "frase": "Conta o que mais sai em janeiro e manda para quem cuida das compras.", "acao": "Comenta aqui", "rodape": "4 de 4"}
+ ]
+}
