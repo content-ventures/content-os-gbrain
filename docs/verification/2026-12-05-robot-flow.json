@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-05T17:07:12.173Z",
+  "api": "0517ab4ec8ca3705464a14e66e49278de1fd1a37",
+  "site": "09514053b6a4f9e73db884133c83ce36e40b716c",
+  "brain": "0fd6a29bee74f99cb5aabe813d2f181fe78fc025",
+  "approvedSourceArchivesMatch": true,
+  "sourceSha256": {
+    "backendSha": "855c7e9cee55052b836ae1e4599434ae74a75c3c9c833af1f9d254e65c2bccb2",
+    "webSha": "441dfd0453985d59bf0783b57a896134c456c5aaed18010b2016219fe31f1549"
+  },
+  "tests": {
+    "backendGateRerun": 1342,
+    "frontendGateRerun": 1537,
+    "dispatchRerun": 16,
+    "fullStackPreviouslyPassedOnSameApiCommit": 609,
+    "noRealAiPreviouslyPassed": 1
+  },
+  "production": {
+    "published": true,
+    "migration": 100,
+    "apiFilesMatched": 881,
+    "workerFilesMatched": 881,
+    "publicScriptsMatched": 17,
+    "persistentOverrideMatches": true,
+    "observation": {
+      "at": "2026-12-05T17:05:52.618Z",
+      "release": "robot-flow-0517ab4ec8ca-09514053b6a4",
+      "observationSeconds": 911,
+      "healthy": true,
+      "otherServicesUnchanged": true,
+      "migration": 100,
+      "errors": {
+        "unexpectedErrors": 0,
+        "signatures": []
+      },
+      "productionMcpConnected": false,
+      "automaticDispatchVerified": false,
+      "realCreationFlowVerified": false
+    }
+  },
+  "mausbot": {
+    "newProductionKeyIssued": false,
+    "webhookCreated": false,
+    "proposedProfilesApplied": false,
+    "temporaryDispatcherStarted": false,
+    "realCreationFlowVerified": false
+  }
+}

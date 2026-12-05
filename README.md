@@ -4,7 +4,11 @@ Cérebro versionado da Content Ventures para o Content OS e os agentes do Mausbo
 Repositório privado: https://github.com/content-ventures/content-os-gbrain.
 O alcance é a plataforma inteira. Cada cliente mantém suas próprias regras e fontes.
 
-## Estado em 04/12/2026
+## Estado em 05/12/2026
+
+[Entrega ao Venâncio: versões, status e próximos passos](docs/VENANCIO_HANDOFF.md).
+API e site foram publicados com progresso e revisão de mídia. A conexão final do
+Mausbot e a homologação real continuam pendentes; os novos perfis são candidatos.
 
 A sincronização automática está ativa: após commit no cofre hospedado, a cópia
 revisada é enviada à branch **`naturaltech-sync`**. Abrir a cópia atual:
