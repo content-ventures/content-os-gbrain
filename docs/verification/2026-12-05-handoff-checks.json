@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-05T20:37:17.778Z",
+  "scope": "handoff documentation; no new runtime deployment",
+  "checks": {
+    "backendGate": {
+      "passed": true,
+      "tests": 1342
+    },
+    "frontendGate": {
+      "passed": true,
+      "tests": 1537
+    },
+    "dispatchTests": {
+      "passed": true,
+      "tests": 16
+    },
+    "newStagedFilesSecretsScan": {
+      "passed": true
+    }
+  },
+  "existingBrainFixtureFinding": {
+    "scanner": "content-os scripts/harness/secrets.ts",
+    "treeScanPassed": false,
+    "historyScanPassed": false,
+    "path": "integrations/gbrain-sync/sync.test.mjs",
+    "currentLine": 18,
+    "historicalCommit": "c279b2d1",
+    "historicalLine": 13,
+    "classification": "synthetic private-key header string in negative rejection test; not an actual credential",
+    "literalPemBlockPresent": false,
+    "reviewed": true,
+    "sourceUnchanged": true,
+    "historyRewritten": false
+  },
+  "credentialsAdded": false,
+  "newRealMediaGenerated": false
+}

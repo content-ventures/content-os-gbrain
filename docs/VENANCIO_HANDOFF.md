@@ -33,7 +33,7 @@ O envio automático do cofre usa **`naturaltech-sync`**, não `venancio-handoff`
 - Preservados os serviços e imagens de `creative-render` (`robot-cca4d0eecc40-1465d8a98b38`) e `render` (`render-hour-a72b67d4`), além de banco, proxy e backups.
 - VPS: publicação em `/home/deploy/.content-os/releases/robot-flow-0517ab4ec8ca-09514053b6a4/`; configuração persistente em `/home/deploy/content-os/compose.override.yaml`. Conferir a versão atual antes de outra implantação; seguir `docs/RUNBOOK.md` da API, seção de publicação por pasta.
 
-Provas: [publicação](verification/2026-12-05-robot-flow.json) e [30 ferramentas MCP](verification/2026-12-05-mcp.json). Na mesma versão passaram 1.342 testes de unidade da API, 609 integrações + prova sem IA real, 1.537 testes do site + build e 16 testes do vigia. As integrações completas foram executadas antes da publicação; não foram repetidas para esta documentação.
+Provas: [publicação](verification/2026-12-05-robot-flow.json), [30 ferramentas MCP](verification/2026-12-05-mcp.json) e [validação da entrega](verification/2026-12-05-handoff-checks.json). Na mesma versão passaram 1.342 testes de unidade da API, 609 integrações + prova sem IA real, 1.537 testes do site + build e 16 testes do vigia. As integrações completas foram executadas antes da publicação; não foram repetidas para esta documentação.
 
 ## O que falta, em ordem
 
@@ -41,7 +41,7 @@ Provas: [publicação](verification/2026-12-05-robot-flow.json) e [30 ferramenta
 2. **Conectar e conferir o MCP de produção no servidor hospedado**, separado do operador, preservando as permissões existentes. Confirmar as 30 ferramentas na execução real dos agentes.
 3. **Aplicar os perfis candidatos**, preservando os papéis do Pedro e as rotinas editoriais pausadas. Os perfis exigem reserva antes da produção, andamento verdadeiro, revisão independente, composição editável e prioridade das camadas alteradas manualmente sobre fontes antigas.
 4. **Ativar o recebimento automático.** `integrations/mausbot/dispatch/` já contém código, provas e instruções; ainda não instalado. Usar o webhook oficial do Editor-chefe com `maxPendingRuns=1`. O vigia consulta a fila a cada 15 s sem IA enquanto vazia. Cada instância atende uma cobertura; o controle administrativo global não provisiona esteiras automaticamente para todos os clientes.
-5. **Homologar peças reais e qualidade**: estática, carrossel, vídeo com voz e uma revisão após edição manual. Nenhuma geração de IA real foi executada nesta entrega. A superioridade de qualidade sobre o motor atual não foi demonstrada.
+5. **Homologar peças reais e qualidade**: estática, carrossel, vídeo com voz e uma revisão após edição manual. Não houve geração real de peças para homologar este fluxo. A superioridade de qualidade sobre o motor atual não foi demonstrada.
 
 Para testar sem o painel do Pedro, o vigia pode rodar temporariamente no contêiner do Mausbot; reinício/redeploy exige reativação. A instalação permanente e os testes de reinício dependem do administrador da hospedagem. Não abrir porta pública nem usar a chave do operador como atalho.
 
@@ -55,4 +55,5 @@ CSV → tarefa → “Gerar com o robô” → etapa/agente confirmados na tela 
 - Site: `src/features/tasks/`, `src/server/delivery-pieces.ts`, `src/ui/os/design/from-artwork.ts`, `src/ui/os/design/open-artwork.ts`.
 - Cérebro/agentes: `integrations/mausbot/`, `integrations/gbrain-sync/` e `clients/naturaltech/current/`.
 - Ler `AGENTS.md` e `docs/HARNESS.md` dos repositórios. Nenhuma chave, sessão, banco, conversa ou backup integra esta entrega. João/Pedro fornecem acesso por canal seguro; novos acessos e testes pagos exigem a autorização correspondente.
+- O scanner de segredos do backend, aplicado ao GBrain, acusa um cabeçalho fictício em `integrations/gbrain-sync/sync.test.mjs`, usado no controle negativo de rejeição. Conferido: marcador em string, sem bloco PEM ou chave. Os arquivos novos passaram na varredura; essa ocorrência preexistente está registrada na validação, sem reescrever histórico.
 - Há trabalho local paralelo anterior nas pastas principais: backend `carousel-logos` (logos/carrossel) e site `evergreen-flow` (fotos/editor). Essas alterações não fazem parte dos commits acima; conferir com os responsáveis antes de incorporá-las. As cópias usadas nesta entrega são isoladas.
