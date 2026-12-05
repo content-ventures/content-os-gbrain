@@ -1,0 +1,41 @@
+# Merge into the existing Mausbot Compose, replacing the service name and mount paths.
+# No public port, no Docker socket and no broad operator credential.
+services:
+  content-os-vigia:
+    image: content-os-vigia:reviewed
+    build:
+      context: ./content-os-vigia/code
+    init: true
+    restart: unless-stopped
+    user: "1000:1000"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 32
+    mem_limit: 128m
+    # Use the actual name of the existing Mausbot service below.
+    network_mode: service:mausbot
+    depends_on:
+      mausbot:
+        condition: service_started
+    volumes:
+      - ./content-os-vigia/secrets:/run/content-os:ro
+      - ./content-os-vigia/state:/var/lib/content-os-vigia
+    command:
+      - --coverage
+      - REPLACE_WITH_COVERAGE_UUID
+      - --folder
+      - /run/content-os
+      - --state
+      - /var/lib/content-os-vigia/health.json
+    healthcheck:
+      test: [CMD, node, /opt/content-os-vigia/service.mjs, --coverage, REPLACE_WITH_COVERAGE_UUID, --folder, /run/content-os, --state, /var/lib/content-os-vigia/health.json, --health]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: 2m
+        max-file: "2"
