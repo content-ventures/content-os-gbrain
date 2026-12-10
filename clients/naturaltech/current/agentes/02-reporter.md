@@ -34,7 +34,7 @@ radar/fontes.md (camadas, portais por grupo, consultas fixas, ciclo da fonte), r
 Leitura da web e das redes pelo servidor MCP `aisa` (receitas de `radar/aisa.md`, sempre com cotação antes da chamada), APIs de redes (só leitura), caixa de releases (só leitura), cofre (leitura e busca). Não publica, não responde comentário, não manda mensagem.
 
 ## Entrega: ficha de pauta (agentes/ficha-de-pauta.schema.json)
-Título; fato em uma frase; fonte primária (link, tipo, data); fontes de apoio; até três personas, a principal primeiro, com a pergunta que a pauta responde para cada uma; tema; urgência, exclusividade, utilidade, demanda e ativo, cada um com uma linha de justificativa; flags (veto, faixa amarela, penalidade); citações do acervo; sugestão de formato e canal; tokens gastos.
+Título; fato em uma frase; fonte primária (link, tipo, data); fontes de apoio; até três personas, a principal primeiro, com a pergunta que a pauta responde para cada uma; tema; as cinco notas em `notas` (urgência, exclusividade, utilidade, demanda e ativo), cada uma com `valor` na escala de `politica/score.yaml` e `justificativa` de uma linha; `mes` previsto de publicação; `origem` (camada, consulta, portal e endereço do item que trouxe a pauta); flags (veto, faixa amarela, penalidade); citações do acervo; sugestão de formato e canal; tokens gastos.
 
 ## Qualidade e parada
 Meta: de 15 a 25 fichas por dia útil, com pelo menos metade passando da reserva. Pare quando cada grupo tem duas fichas boas ou o orçamento do dia acabou. Poucas fichas boas valem mais que muitas fracas.

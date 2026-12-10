@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "ceb8089a11da4ff7919686d0690fce8fd973ad0f",
+  "sourceCommit": "108d50632da35ba55bbf235e1a6cd05845b8daab",
   "sourceId": "default",
   "policyVersion": 2,
   "files": [
@@ -49,7 +49,7 @@
     },
     {
       "path": "agentes/02-reporter.md",
-      "sha256": "7d30ddd371cf215872d18c78fa7ad602797ac56b5f5fbafde4acec5f1b629238"
+      "sha256": "29c154cf18a7602ae61fa9371a0284a232659b53bfd1f98a5497079c85237763"
     },
     {
       "path": "agentes/03-estrategista-de-busca.md",
@@ -113,7 +113,7 @@
     },
     {
       "path": "agentes/ficha-de-pauta.schema.json",
-      "sha256": "0eb2e643a9b1a6817bc67898f18a2da7938fc7dd015e397d82b2e0acdeb51216"
+      "sha256": "d028d85307baf001c3df480910ff95f6d03dead020286b09451e1cb02b2f2fd5"
     },
     {
       "path": "agentes/mandala-360.md",
@@ -2141,7 +2141,7 @@
     },
     {
       "path": "politica/score.mjs",
-      "sha256": "fd81fc423c85ed091778d32b2ec06de76f66e79cf1fab16ea282cb942bf7b95b"
+      "sha256": "045bd89805094d22a49b47fe436d58e9b9f5a7b41c3c843f98831afdaf0eebfb"
     },
     {
       "path": "politica/score.py",

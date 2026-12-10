@@ -115,10 +115,28 @@ function arredonda(x) { // como o round do Python: meio vai para o par
   if (Math.abs(d - 0.5) < 1e-9) return f % 2 === 0 ? f : f + 1;
   return Math.round(x);
 }
+// A ficha do Repórter (agentes/ficha-de-pauta.schema.json) traz a fonte em bloco (fonte.tipo) e as cinco notas
+// em notas.<bloco>.valor. Os casos de calibragem (casos*.json) trazem tudo solto. A régua lê os dois formatos.
+const BLOCOS_DA_FICHA = ["urgencia", "exclusividade", "utilidade", "demanda", "ativo"];
+function tipoDaFonte(c) {
+  return c.fonte && typeof c.fonte === "object" ? c.fonte.tipo : c.fonte;
+}
+function nota(c, k) {
+  const v = c.notas && c.notas[k] && typeof c.notas[k] === "object" ? c.notas[k].valor : typeof c[k] === "number" ? c[k] : undefined;
+  if (typeof v !== "number") throw new Error(`falta a nota de ${k} (notas.${k}.valor)`);
+  if (!(String(v) in M.escalas[k])) throw new Error(`nota de ${k} fora da escala: ${v} (vale ${Object.keys(M.escalas[k]).join(", ")})`);
+  return v;
+}
+// Mês da fase da feira: o da ficha (mês previsto de publicação), senão o mês corrente em São Paulo.
+function mesDe(c) {
+  if (Number.isInteger(c.mes) && c.mes >= 1 && c.mes <= 12) return [c.mes, "ficha"];
+  return [Number(new Intl.DateTimeFormat("en-US", { timeZone: "America/Sao_Paulo", month: "numeric" }).format(new Date())), "mês corrente"];
+}
 export function score(c) {
   const flags = c.flags || [];
   const veto = flags.filter((f) => M.vetos.includes(f));
-  if (c.fonte === "agregador" && !veto.includes("sem_fonte")) veto.push("sem_fonte");
+  const fonte = tipoDaFonte(c);
+  if (fonte === "agregador" && !veto.includes("sem_fonte")) veto.push("sem_fonte");
   let melhor = 0; const lados = new Set();
   for (const s of c.icps) {
     if (!AF[s]) throw new Error(`ICP desconhecido: ${s}`);
@@ -128,15 +146,16 @@ export function score(c) {
     if (a >= 0.6) lados.add(PESOS[s].lado);
   }
   if (!(c.tema in M.tema_prioridade)) throw new Error(`tema fora da régua: ${c.tema}`);
-  if (!(c.fonte in M.fonte_tipo)) throw new Error(`tipo de fonte fora da régua: ${c.fonte}`);
+  if (!(fonte in M.fonte_tipo)) throw new Error(`tipo de fonte fora da régua: ${JSON.stringify(fonte)}`);
   const b = {
     publico: arredonda(Math.min(26 * melhor / PMAX + (lados.size === 2 ? 4 : 0), 30)),
     tema: M.tema_prioridade[c.tema],
-    fonte: M.fonte_tipo[c.fonte],
+    fonte: M.fonte_tipo[fonte],
   };
-  const fase = M.momento_fase.fases[String(c.mes)];
+  const [mes, origem_do_mes] = mesDe(c);
+  const fase = M.momento_fase.fases[String(mes)];
   b.momento = (M.momento_fase[c.tema] || {})[fase] ?? 7;
-  for (const k of ["urgencia", "exclusividade", "utilidade", "demanda", "ativo"]) b[k] = c[k];
+  for (const k of BLOCOS_DA_FICHA) b[k] = nota(c, k);
   const pen = flags.filter((f) => f in M.penalidades).reduce((s, f) => s + M.penalidades[f], 0);
   const total = Object.values(b).reduce((s, v) => s + v, 0) + pen;
   const amarela = flags.filter((f) => M.faixa_amarela.includes(f));
@@ -146,7 +165,7 @@ export function score(c) {
     decisao = total >= M.limiares.entra ? "Entra" : total >= M.limiares.reserva ? "Reserva" : "Arquiva";
     faixa = amarela.length ? "amarela" : "verde";
   }
-  return { total, blocos: b, pen, veto, amarela, decisao, faixa, fase };
+  return { total, blocos: b, pen, veto, amarela, decisao, faixa, fase, mes, origem_do_mes, versao_da_regua: M.versao };
 }
 
 const NOMES = { politica_partidaria: "política partidária", alegacao_de_saude: "alegação de saúde", negativa_sem_ato_oficial: "negativa sem ato oficial", processo_em_andamento: "processo em andamento", concorrente_direto: "concorrente direto", trend_sem_ponte: "assunto do dia sem ponte", data_comemorativa: "data comemorativa", sem_fonte: "sem fonte", tragedia_ou_vida_privada: "tragédia ou vida privada", data_da_feira_nao_confirmada: "data da feira não confirmada", negativa_com_ato_oficial: "negativa com ato oficial", politica_publica: "política pública", marca_nao_expositora_fato: "marca que não expõe citada como fato", saude_adjacente: "tema de saúde", decisao_judicial_final: "decisão judicial final", imagem_com_ia: "imagem com IA", pessoa_sem_autorizacao_registrada: "pessoa sem autorização registrada", marca_nao_expositora_vitrine: "destaque de marca que não expõe", vitrine_acima_da_cota: "novidade de expositor acima da cota", lado_acima_da_cota: "lado acima da cota", repeticao_14_dias: "repetição em 14 dias" };
@@ -159,7 +178,14 @@ if (!direto) {
 } else if (args[0] === "--fichas") {
   const dado = JSON.parse(readFileSync(args[1], "utf8"));
   const lista = Array.isArray(dado) ? dado : [dado];
-  console.log(JSON.stringify(lista.map((c) => ({ id: c.id ?? null, titulo: c.titulo ?? null, ...score(c) })), null, 2));
+  // Uma ficha com erro não derruba as outras: ela sai com o campo erro, e o código de saída vira 1.
+  let falhas = 0;
+  const saida = lista.map((c) => {
+    const id = c.id ?? null, titulo = c.titulo ?? c.previa?.titulo ?? null;
+    try { return { id, titulo, ...score(c) }; } catch (e) { falhas++; return { id, titulo, erro: e.message }; }
+  });
+  console.log(JSON.stringify(saida, null, 2));
+  if (falhas) { console.error(`${falhas} de ${lista.length} ficha(s) sem nota: veja o campo erro.`); process.exitCode = 1; }
 } else if (args.length === 0) {
   const casos = JSON.parse(readFileSync(join(R, "casos.json"), "utf8"));
   const L = ["---", "type: jurisprudencia", "title: Casos julgados da Naturaltech", "feira: naturaltech", "tags: [politica-editorial, score, casos]", "---", "",

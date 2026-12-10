@@ -15,6 +15,78 @@
     "id": {
       "type": "string"
     },
+    "titulo": {
+      "type": "string"
+    },
+    "mes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12,
+      "description": "Mês previsto de publicação. A régua usa para a parte momento da nota; se faltar, usa o mês corrente e avisa em origem_do_mes."
+    },
+    "notas": {
+      "type": "object",
+      "description": "As cinco notas que a régua (politica/score.mjs) soma, nas escalas de politica/score.yaml, cada uma com uma linha de justificativa. Obrigatória a partir da triagem.",
+      "required": [
+        "urgencia",
+        "exclusividade",
+        "utilidade",
+        "demanda",
+        "ativo"
+      ],
+      "properties": {
+        "urgencia": {
+          "type": "object",
+          "required": ["valor", "justificativa"],
+          "properties": {
+            "valor": {"enum": [5, 3, 1], "description": "5 perde valor em 48 horas; 3 vale por uma semana; 1 não vence"},
+            "justificativa": {"type": "string"}
+          }
+        },
+        "exclusividade": {
+          "type": "object",
+          "required": ["valor", "justificativa"],
+          "properties": {
+            "valor": {"enum": [8, 5, 2, 0], "description": "8 dado inédito da feira; 5 acesso que só a feira tem; 2 fonte pública com leitura própria; 0 repete o que já saiu"},
+            "justificativa": {"type": "string"}
+          }
+        },
+        "utilidade": {
+          "type": "object",
+          "required": ["valor", "justificativa"],
+          "properties": {
+            "valor": {"enum": [7, 4, 1], "description": "7 diz o que muda ou o que fazer; 4 informa; 1 curiosidade"},
+            "justificativa": {"type": "string"}
+          }
+        },
+        "demanda": {
+          "type": "object",
+          "required": ["valor", "justificativa"],
+          "properties": {
+            "valor": {"enum": [5, 3, 0], "description": "5 pergunta ou busca comprovada; 3 aparece em comentário ou atendimento; 0 sem sinal"},
+            "justificativa": {"type": "string"}
+          }
+        },
+        "ativo": {
+          "type": "object",
+          "required": ["valor", "justificativa"],
+          "properties": {
+            "valor": {"enum": [5, 3, 0], "description": "5 citação exata e imagem autorizada; 3 um dos dois; 0 nenhum"},
+            "justificativa": {"type": "string"}
+          }
+        }
+      }
+    },
+    "origem": {
+      "type": "object",
+      "description": "De onde a pauta veio na coleta. Alimenta o relatório da passada e o registro de fontes (radar/fontes-registro.csv).",
+      "properties": {
+        "camada": {"type": "string", "description": "Camada do radar (radar/fontes.md), por exemplo 3 Busca fechada"},
+        "consulta": {"type": "string", "description": "Termo ou consulta que trouxe o item"},
+        "portal": {"type": "string", "description": "Domínio do portal que publicou o item"},
+        "endereco_do_item": {"type": "string"}
+      }
+    },
     "estado": {
       "enum": [
         "coletada",
@@ -470,8 +542,24 @@
       "then": {},
       "else": {
         "required": [
+          "notas",
           "score",
           "faixa"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": ["estado"],
+        "properties": {
+          "estado": {
+            "const": "triada"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "notas"
         ]
       }
     }
